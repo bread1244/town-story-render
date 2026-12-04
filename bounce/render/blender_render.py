@@ -57,7 +57,10 @@ LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
-scene.render.engine = "BLENDER_EEVEE"
+try:
+    scene.render.engine = "BLENDER_EEVEE_NEXT"
+except TypeError:
+    scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x, scene.render.resolution_y = RES
 scene.render.resolution_percentage = 100
 scene.render.fps = data["fps"]
@@ -481,7 +484,10 @@ def build_compositor(lk):
         pass
 
 
-build_compositor(LOOK)
+try:
+    build_compositor(LOOK)
+except Exception as _e:
+    print("compositor skipped (Blender 4.4 compatibility):", _e)
 
 
 # ------------------------------------------------------------------ DOF

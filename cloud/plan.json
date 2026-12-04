@@ -1,0 +1,158 @@
+{
+  "cast": { "kid": "red", "sis": "mia", "dad": "dad", "mom": "mom", "mayor": "mayor", "doc": "doctor", "teacher": "teacher" },
+  "beats": [
+    {
+      "text": "In this town, you can only talk in questions.",
+      "set": "school_front",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "determined", "at": 0 },
+        { "who": "kid", "do": "point", "at": "w1" }
+      ],
+      "life": [2, 1]
+    },
+    {
+      "text": "So the barber asks, Do you want a haircut?",
+      "set": "school_front",
+      "place": { "dad": [0, 0.5, 0] },
+      "do": [
+        { "who": "dad", "do": "face", "face": "happy", "at": 0 },
+        { "who": "dad", "do": "point", "at": "w1" }
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "The mayor asks, Can I have your vote?",
+      "set": "school_front",
+      "place": { "mayor": [0, 0.5, 0] },
+      "do": [
+        { "who": "mayor", "do": "face", "face": "happy", "at": 0 },
+        { "who": "mayor", "do": "wave", "at": "w1" }
+      ],
+      "life": [1, 0]
+    },
+    {
+      "text": "Even the dog barks, Who is a good boy?",
+      "set": "park",
+      "place": { "sis": [0, 0.5, 0] },
+      "turkeys": [ { "id": "dog", "style": "dog", "at": [4.5, 0.5, 0] } ],
+      "do": [
+        { "who": "sis", "do": "face", "face": "joy", "at": 0 },
+        { "who": "sis", "do": "point", "at": "w1" }
+      ],
+      "life": [1, 1]
+    },
+    {
+      "text": "Nobody can answer a question.",
+      "set": "school_hall",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "confused", "at": 0 },
+        { "who": "kid", "do": "point", "at": "w1" }
+      ],
+      "life": [2, 0],
+      "shots": [ { "on": "kid", "size": "medium", "height": "chest", "az": 0, "at": 0 } ]
+    },
+    {
+      "text": "School is just one big quiz.",
+      "set": "school_hall",
+      "place": { "teacher": [0, 0.5, 0] },
+      "do": [
+        { "who": "teacher", "do": "face", "face": "happy", "at": 0 },
+        { "who": "teacher", "do": "point", "at": "w1" }
+      ],
+      "life": [2, 0]
+    },
+    {
+      "text": "The doctor asks, Where does it hurt?",
+      "set": "doctor_office",
+      "place": { "doc": [0, 0.5, 0] },
+      "do": [
+        { "who": "doc", "do": "face", "face": "happy", "at": 0 },
+        { "who": "doc", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "And the patient asks, Do you have to ask?",
+      "set": "doctor_office",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "confused", "at": 0 },
+        { "who": "kid", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "It is driving everyone crazy.",
+      "set": "park",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "angry", "at": 0 },
+        { "who": "kid", "do": "point", "at": "w1" }
+      ],
+      "life": [1, 1]
+    },
+    {
+      "text": "But then a baby says, Mama.",
+      "set": "dining_room",
+      "place": { "mom": [0, 0.5, 0] },
+      "do": [
+        { "who": "mom", "do": "face", "face": "happy", "at": 0 },
+        { "who": "mom", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "And the whole town goes silent.",
+      "set": "dining_room",
+      "place": { "dad": [0, 0.5, 0] },
+      "do": [
+        { "who": "dad", "do": "face", "face": "oh", "at": 0 },
+        { "who": "dad", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "Because the rule only works on questions.",
+      "set": "baseplate",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "determined", "at": 0 },
+        { "who": "kid", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0],
+      "shots": [ { "on": "kid", "size": "medium", "height": "chest", "az": 0, "at": 0 } ]
+    },
+    {
+      "text": "So the baby broke it.",
+      "set": "baseplate",
+      "place": { "sis": [0, 0.5, 0] },
+      "do": [
+        { "who": "sis", "do": "face", "face": "joy", "at": 0 },
+        { "who": "sis", "do": "point", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "The end.",
+      "set": "baseplate",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "wave", "at": 0 },
+        { "who": "kid", "do": "face", "face": "happy", "at": "w1" }
+      ],
+      "life": [0, 0]
+    },
+    {
+      "text": "Or is it?",
+      "set": "baseplate",
+      "place": { "kid": [0, 0.5, 0] },
+      "do": [
+        { "who": "kid", "do": "face", "face": "oh", "at": 0 },
+        { "who": "kid", "do": "look", "turn": 20, "at": "w1" }
+      ],
+      "life": [0, 0]
+    }
+  ]
+}

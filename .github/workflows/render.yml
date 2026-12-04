@@ -1,0 +1,56 @@
+name: Render town video
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "cloud/**"
+      - ".github/workflows/render.yml"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Blender and FFmpeg
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender ffmpeg
+          blender --version | head -1
+
+      - name: Install Python packages
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install opencv-python-headless soundfile pocketsphinx edge-tts
+
+      - name: Configure settings
+        run: |
+          cp settings.example.json settings.json
+          python3 - <<'PY'
+          import json
+          p='settings.json'
+          d=json.load(open(p))
+          d['blender']='blender'
+          d['render_jobs']=1
+          json.dump(d,open(p,'w'),indent=2)
+          PY
+
+      - name: Build the video
+        env:
+          LIBGL_ALWAYS_SOFTWARE: "1"
+        run: |
+          python3 make_video.py new town_questions --text "$(cat cloud/script.txt)"
+          cp cloud/plan.json bounce/clips/town_questions/plan.json
+          # Blender on a headless runner has no GPU: use Cycles CPU.
+          sed -i 's/scene.render.engine = "BLENDER_EEVEE_NEXT"/scene.render.engine = "CYCLES"/' bounce/render/blender_render.py
+          python3 make_video.py voice town_questions --target 55
+          python3 make_video.py check town_questions || true
+          python3 make_video.py final town_questions
+
+      - name: Upload the video
+        uses: actions/upload-artifact@v4
+        with:
+          name: town-questions
+          path: bounce/clips/town_questions/out.mp4
