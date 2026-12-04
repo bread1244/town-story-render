@@ -8,6 +8,7 @@ bounce/clips/*/
 bounce/out/
 cast_lineup.png
 *.log
+blender-*-linux-x64/
 
 # your own recording notes
 FILMING_NOTES.md

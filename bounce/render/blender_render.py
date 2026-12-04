@@ -46,6 +46,7 @@ FR = opt("--frames", None)
 QUALITY = opt("--quality", "auto")
 if QUALITY == "auto":
     QUALITY = "final" if (RES[0] >= 1080 or SAMPLES >= 32) else "preview"
+ENGINE = os.environ.get("RENDER_ENGINE", "eevee").lower()
 FACES = os.path.join(ROOT, "assets", "generated", "faces")
 
 data = json.load(open(bake_path))
@@ -58,7 +59,14 @@ LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 try:
-    scene.render.engine = "BLENDER_EEVEE_NEXT"
+    if ENGINE == "cycles":
+        scene.render.engine = "CYCLES"
+        scene.cycles.device = "CPU"
+        scene.cycles.samples = SAMPLES
+        scene.cycles.use_denoising = True
+        scene.cycles.max_bounces = 4
+    else:
+        scene.render.engine = "BLENDER_EEVEE_NEXT"
 except TypeError:
     scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x, scene.render.resolution_y = RES

@@ -1,58 +1,152 @@
-name: Render town video
+name: Render and post town short
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "cloud/**"
-      - ".github/workflows/render.yml"
+    inputs:
+      clip:
+        description: "Clip folder name (blank = next in cloud/queue.json)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Render only (no YouTube upload, no Discord, no commit)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "0 2 * * *" # 09:00 Asia/Bangkok
+
+permissions:
+  contents: write
+
+concurrency:
+  group: town-render
+  cancel-in-progress: false
+
+env:
+  RENDER_ENGINE: cycles
+  BLENDER_VERSION: 4.4.3
+  LIBGL_ALWAYS_SOFTWARE: "1"
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install Blender and FFmpeg
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y blender ffmpeg
-          blender --version | head -1
+      - name: Pick the clip
+        id: pick
+        env:
+          REQUESTED_CLIP: ${{ inputs.clip }}
+        run: python3 cloud/next_clip.py
 
-      - name: Install Python packages
+      - name: Stop when the queue is empty
+        if: steps.pick.outputs.clip == ''
         run: |
-          python3 -m pip install --upgrade pip
-          python3 -m pip install opencv-python-headless soundfile pocketsphinx edge-tts pillow numpy
+          echo "Queue is empty - nothing to render."
+          exit 0
+
+      - name: Cache Blender
+        id: bcache
+        uses: actions/cache@v4
+        with:
+          path: blender-${{ env.BLENDER_VERSION }}-linux-x64
+          key: blender-${{ env.BLENDER_VERSION }}-linux-x64
+
+      - name: Install Blender
+        if: steps.bcache.outputs.cache-hit != 'true'
+        run: |
+          wget -q "https://download.blender.org/release/Blender${BLENDER_VERSION%.*}/blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          tar -xf "blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          rm "blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          "./blender-${BLENDER_VERSION}-linux-x64/blender" --version | head -1
+
+      - name: Install FFmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --upgrade pip -q
+          python3 -m pip install -q -r requirements.txt -r cloud/requirements.txt
 
       - name: Configure settings
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
         run: |
-          cp settings.example.json settings.json
           python3 - <<'PY'
-          import json
-          p='settings.json'
-          d=json.load(open(p))
-          d['blender']='blender'
-          d['render_jobs']=1
-          json.dump(d,open(p,'w'),indent=2)
+          import json, os
+          d = json.load(open("settings.example.json"))
+          d["blender"] = os.path.abspath("blender-%s-linux-x64/blender" % os.environ["BLENDER_VERSION"])
+          d["render_jobs"] = 4
+          d["voice"]["provider"] = "kokoro"  # never used: the voice is pre-generated
+          json.dump(d, open("settings.json", "w"), indent=2)
           PY
 
-      - name: Build the video
+      - name: Stage the clip
         env:
-          LIBGL_ALWAYS_SOFTWARE: "1"
+          CLIP: ${{ steps.pick.outputs.clip }}
         run: |
-          python3 make_video.py new town_questions --text "$(cat cloud/script.txt)"
-          cp cloud/plan.json bounce/clips/town_questions/plan.json
-          mkdir -p bounce/clips/town_questions/audio
-          cp cloud/voice/vo_raw.mp3 bounce/clips/town_questions/audio/vo_raw.mp3
-          cp cloud/voice/timings.json bounce/clips/town_questions/timings.json
-          # Blender on a headless runner has no GPU: use Cycles CPU.
-          sed -i 's/scene.render.engine = "BLENDER_EEVEE_NEXT"/scene.render.engine = "CYCLES"/' bounce/render/blender_render.py
-          python3 make_video.py check town_questions || true
-          python3 make_video.py final town_questions
+          set -e
+          test -f "cloud/clips/$CLIP/plan.json"
+          test -f "cloud/clips/$CLIP/story.py"
+          test -f "cloud/clips/$CLIP/audio/vo.wav"
+          test -f "cloud/clips/$CLIP/audio/music.mp3"
+          test -f "cloud/clips/$CLIP/timings.json"
+          mkdir -p "bounce/clips/$CLIP/audio"
+          cp cloud/clips/$CLIP/script.txt "bounce/clips/$CLIP/script.txt"
+          cp cloud/clips/$CLIP/plan.json "bounce/clips/$CLIP/plan.json"
+          cp cloud/clips/$CLIP/story.py "bounce/clips/$CLIP/story.py"
+          cp cloud/clips/$CLIP/timings.json "bounce/clips/$CLIP/timings.json"
+          cp cloud/clips/$CLIP/audio/vo.wav "bounce/clips/$CLIP/audio/vo.wav"
+          cp cloud/clips/$CLIP/audio/music.mp3 "bounce/clips/$CLIP/audio/music.mp3"
 
-      - name: Upload the video
+      - name: Check the plan
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
+        run: python3 make_video.py check "$CLIP" || true
+
+      - name: Render the final
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
+        run: |
+          python3 make_video.py final "$CLIP" --jobs 4
+          test -s "bounce/clips/$CLIP/out.mp4"
+
+      - name: Upload the artifact
         uses: actions/upload-artifact@v4
         with:
-          name: town-questions
-          path: bounce/clips/town_questions/out.mp4
+          name: ${{ steps.pick.outputs.clip }}
+          path: bounce/clips/${{ steps.pick.outputs.clip }}/out.mp4
+
+      - name: Upload to YouTube
+        id: youtube
+        if: ${{ !inputs.dry_run }}
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          URL=$(python3 cloud/upload_youtube.py "$CLIP" "bounce/clips/$CLIP/out.mp4" | tail -1)
+          echo "url=$URL" >> "$GITHUB_OUTPUT"
+          echo "Posted: $URL"
+
+      - name: Discord ping
+        if: ${{ !inputs.dry_run }}
+        env:
+          URL: ${{ steps.youtube.outputs.url }}
+          CLIP: ${{ steps.pick.outputs.clip }}
+        run: |
+          TITLE=$(python3 -c "import json,os;print(json.load(open('cloud/clips/%s/meta.json'%os.environ['CLIP'],encoding='utf-8-sig'))['title'])")
+          python3 cloud/notify.py "**New short posted:** $TITLE
+          $URL"
+
+      - name: Record the post
+        if: ${{ !inputs.dry_run }}
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
+          URL: ${{ steps.youtube.outputs.url }}
+        run: |
+          python3 cloud/mark_posted.py "$CLIP" "$URL"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cloud/posted.json
+          git commit -m "posted: $CLIP"
+          git push

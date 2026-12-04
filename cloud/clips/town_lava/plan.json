@@ -1,0 +1,1422 @@
+{
+  "cast": {
+    "kid": "red",
+    "sis": "mia",
+    "friend": "jax",
+    "teacher": "teacher",
+    "lunchlady": "lunchlady",
+    "grandma": "grandma",
+    "mayor": "mayor",
+    "doc": "doctor"
+  },
+  "beats": [
+    {
+      "text": "In this town, walking is illegal.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -14,
+          1.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            14,
+            1.5
+          ],
+          "stop": false,
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "jump",
+          "dx": 3,
+          "height": 1.8,
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Everyone runs. Everywhere.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -10,
+          -1.5,
+          -90.0
+        ],
+        "sis": [
+          10,
+          2.5,
+          90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            10,
+            -1.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            -10,
+            2.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The doctor runs to your bed.",
+      "set": "doctor_office",
+      "place": {
+        "doc": [
+          7,
+          4.5,
+          115.8
+        ]
+      },
+      "do": [
+        {
+          "who": "doc",
+          "do": "run",
+          "to": [
+            1,
+            1.6
+          ],
+          "stop": true,
+          "at": "w0"
+        },
+        {
+          "who": "doc",
+          "do": "face",
+          "face": "happy",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "doc",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ],
+      "not_shown": {
+        "bed": "doctor bursts into the office; the bed is out of frame"
+      }
+    },
+    {
+      "text": "The teacher runs while she teaches.",
+      "set": "school_hall",
+      "place": {
+        "teacher": [
+          -12,
+          1.5,
+          -90.0
+        ],
+        "kid": [
+          0,
+          -2.5,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "run",
+          "to": [
+            12,
+            1.5
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "teacher",
+          "do": "point",
+          "at": "w4"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w2"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "teacher",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The lunch lady runs while she serves.",
+      "set": "cafeteria",
+      "place": {
+        "lunchlady": [
+          -10,
+          2.5,
+          -90.0
+        ],
+        "kid": [
+          3,
+          -2.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "lunchlady",
+          "do": "run",
+          "to": [
+            10,
+            2.5
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "lunchlady",
+          "do": "point",
+          "at": "w5"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "lunchlady",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Grandma runs. She is eighty four.",
+      "set": "park",
+      "place": {
+        "grandma": [
+          -9,
+          2.5,
+          -90.0
+        ],
+        "kid": [
+          4,
+          -1.8,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "grandma",
+          "do": "run",
+          "to": [
+            9,
+            2.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "grandma",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        },
+        {
+          "who": "kid",
+          "do": "point",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        2,
+        1
+      ],
+      "shots": [
+        {
+          "on": "grandma",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Toddlers sprint at forty miles an hour.",
+      "set": "park",
+      "place": {
+        "sis": [
+          -8,
+          4.0,
+          -90.0
+        ],
+        "friend": [
+          8,
+          -0.5,
+          90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            9,
+            4.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "friend",
+          "do": "run",
+          "to": [
+            -9,
+            -0.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        2,
+        1
+      ],
+      "shots": [
+        {
+          "on": "sis",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Even the dog runs.",
+      "set": "park",
+      "place": {
+        "kid": [
+          -8,
+          2.0,
+          -90.0
+        ]
+      },
+      "turkeys": [
+        {
+          "id": "dog",
+          "style": "dog",
+          "at": [
+            4.0,
+            -2.0,
+            0
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            8,
+            2.0
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "kid",
+          "do": "point",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The gym teacher got fired for standing still.",
+      "set": "school_hall",
+      "place": {
+        "teacher": [
+          0,
+          1.0,
+          0
+        ],
+        "kid": [
+          -12,
+          -4.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "alive",
+          "until": "w9"
+        },
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            12,
+            -4.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "teacher",
+          "do": "fall_back",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "on": "teacher",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "School has no hallways. It has a track.",
+      "set": "school_hall",
+      "place": {
+        "kid": [
+          -14,
+          -2.6,
+          -90.0
+        ],
+        "sis": [
+          14,
+          2.6,
+          90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            14,
+            -2.6
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            -14,
+            2.6
+          ],
+          "at": "w1"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Lunch is a sprint.",
+      "set": "cafeteria",
+      "place": {
+        "kid": [
+          -10,
+          -0.5,
+          -90.0
+        ],
+        "sis": [
+          10,
+          3.5,
+          90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            10,
+            -0.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            -10,
+            3.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        2,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The bus does not stop. It slows down.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          0,
+          3.4,
+          -90.0
+        ]
+      },
+      "bus": "w1",
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            12,
+            3.4
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "kid",
+          "do": "point",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The bus has a spoiler now.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -6,
+          -1.0,
+          0
+        ],
+        "sis": [
+          5,
+          3.5,
+          0
+        ]
+      },
+      "bus": "w2",
+      "do": [
+        {
+          "who": "kid",
+          "do": "point",
+          "at": "w2"
+        },
+        {
+          "who": "sis",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        2,
+        1
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The librarian runs between the shelves.",
+      "set": "school_hall",
+      "place": {
+        "teacher": [
+          -10,
+          -1.0,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "run",
+          "to": [
+            10,
+            -1.0
+          ],
+          "at": "w1"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "teacher",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The fire drill is the only time anyone stands still.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -4.5,
+          2.0,
+          0
+        ],
+        "sis": [
+          0,
+          2.0,
+          0
+        ],
+        "friend": [
+          4.5,
+          2.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "alive",
+          "until": "w11"
+        },
+        {
+          "who": "sis",
+          "do": "alive",
+          "until": "w11"
+        },
+        {
+          "who": "friend",
+          "do": "alive",
+          "until": "w11"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "sis",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "And it is the best part of the day.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -4.5,
+          2.0,
+          0
+        ],
+        "sis": [
+          0,
+          2.0,
+          0
+        ],
+        "friend": [
+          4.5,
+          2.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "joy",
+          "at": "w1"
+        },
+        {
+          "who": "sis",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "friend",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        },
+        {
+          "who": "friend",
+          "do": "hop",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "sis",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Nobody has ever seen this town standing still.",
+      "set": "baseplate",
+      "place": {
+        "kid": [
+          -14,
+          -6,
+          -90.0
+        ],
+        "sis": [
+          14,
+          -2,
+          90.0
+        ],
+        "friend": [
+          -14,
+          2,
+          -90.0
+        ],
+        "grandma": [
+          14,
+          6,
+          90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            14,
+            -6
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            -14,
+            -2
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "friend",
+          "do": "run",
+          "to": [
+            14,
+            2
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "grandma",
+          "do": "run",
+          "to": [
+            -14,
+            6
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        3,
+        3
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "The town has one bench. Nobody sits on it.",
+      "set": "park",
+      "place": {
+        "kid": [
+          -6,
+          3.0,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            0,
+            3.0
+          ],
+          "stop": true,
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "turn": 20,
+          "at": "w6"
+        },
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            10,
+            3.0
+          ],
+          "at": "w8"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "But the mayor walks.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -10,
+          0.0,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            10,
+            0.0
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Slowly. Everywhere.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          2,
+          0.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            4,
+            0.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "look",
+          "turn": -10,
+          "at": "w2"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Nobody knows why.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -3,
+          3.2,
+          0
+        ],
+        "mayor": [
+          3,
+          -0.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "confused",
+          "at": "w2"
+        },
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            6,
+            -0.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Nobody asks.",
+      "set": "school_front",
+      "place": {
+        "kid": [
+          -3,
+          3.2,
+          0
+        ],
+        "mayor": [
+          6,
+          -0.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "turn": -25,
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            9,
+            -0.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "He is never late.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -8,
+          0.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            2,
+            0.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        2,
+        1
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Not once. In forty years.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          2,
+          0.0,
+          -90.0
+        ],
+        "kid": [
+          -8,
+          4.3,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            10,
+            0.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            10,
+            4.3
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "So the town let him.",
+      "set": "baseplate",
+      "place": {
+        "mayor": [
+          0,
+          -1.0,
+          -90.0
+        ],
+        "kid": [
+          -12,
+          3.5,
+          -90.0
+        ],
+        "sis": [
+          12,
+          -5.0,
+          90.0
+        ],
+        "grandma": [
+          -12,
+          7.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            4,
+            -1.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            12,
+            3.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "sis",
+          "do": "run",
+          "to": [
+            -12,
+            -5.0
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "grandma",
+          "do": "run",
+          "to": [
+            12,
+            7.5
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "He takes his time.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -2,
+          0.5,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            1,
+            0.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        }
+      ],
+      "life": [
+        2,
+        2
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "His dog walks too. Slowly.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -2,
+          0.0,
+          -90.0
+        ]
+      },
+      "turkeys": [
+        {
+          "id": "dog",
+          "style": "dog",
+          "at": [
+            1.5,
+            4.2,
+            0
+          ]
+        }
+      ],
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            4,
+            0.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "point",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        1,
+        1
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Welcome to Maple Hill. Keep up.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          0,
+          0.0,
+          -90.0
+        ],
+        "kid": [
+          -10,
+          4.2,
+          -90.0
+        ],
+        "friend": [
+          -10,
+          -4.0,
+          -90.0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            6,
+            0.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "run",
+          "to": [
+            10,
+            4.2
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "friend",
+          "do": "run",
+          "to": [
+            10,
+            -4.0
+          ],
+          "at": "w0"
+        }
+      ],
+      "life": [
+        3,
+        2
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "follow": true,
+          "at": 0
+        }
+      ]
+    }
+  ]
+}
