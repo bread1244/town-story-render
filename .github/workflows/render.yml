@@ -23,7 +23,7 @@ jobs:
       - name: Install Python packages
         run: |
           python3 -m pip install --upgrade pip
-          python3 -m pip install opencv-python-headless soundfile pocketsphinx edge-tts
+          python3 -m pip install opencv-python-headless soundfile pocketsphinx edge-tts pillow numpy
 
       - name: Configure settings
         run: |
