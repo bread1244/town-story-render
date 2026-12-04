@@ -1,4 +1,4 @@
-# Story pipeline: script to finished "In this world" Short (bounce engine)
+﻿# Story pipeline: script to finished "In this world" Short (bounce engine)
 
 This is the template every new video follows. The smallest complete example is `examples/demo/` (script.txt +
 plan.json); `python make_video.py demo` renders it. The steps are:
@@ -17,7 +17,7 @@ plan.json); `python make_video.py demo` renders it. The steps are:
 |---|---|
 | animation | Potemer-style spring animation (STYLE.md, ENGINE.md, BOUNCE_ANIMATION_GUIDE.md). Never compromise it. |
 | cuts | A cut or camera change at least every 3 s. Hard cuts. A whoosh only when the place changes. |
-| scenes | **Every line happens in the place the script names.** School → hallway with lockers and kids. Walking to school → sidewalk with the school behind and a bus passing. Cafeteria → counter, trays, lunch lady. "In the mirror" → bedroom with a real mirror. |
+| scenes | **Every line happens in the place the script names.** School â†’ hallway with lockers and kids. Walking to school â†’ sidewalk with the school behind and a bus passing. Cafeteria â†’ counter, trays, lunch lady. "In the mirror" â†’ bedroom with a real mirror. |
 | fullness | Backgrounds are never empty. Extras walk the lanes and stand in groups (moves/crowd.py), set dressing fills every angle. Skip extras only where it makes no sense (alone in a bedroom, at night). |
 | captions | ONE word at a time, lowercase. Fredoka Bold, white, thick black outline, soft shadow, pop-in. Cap height 34/540 of the width, baseline 61 % down. No speech bubbles. |
 | colour | Vivid but not crunchy: `tools/grade.py` preset `vivid` (v2: slightly brighter, less contrast/saturation than v1). Applied to every frame in post. |
@@ -68,7 +68,34 @@ passes the hook if, in the first second, a person moves 2.5+ studs from where th
 crowd surge), a moving prop with a `path` travels 2.5+ studs (crash, thrown object, vehicle), or a body changes
 size (girth 0.3+). Otherwise it fails the hook and prints what it measured.
 
-## 0d. Making and keeping new sets
+## 0d. Retention: the story ladder (study of R6Rants "Secrets Turn To MICE", 7.4M views, 100 s, 2026-12-04)
+
+A list of gags does not hold people to the end. A story with a ladder does. Every "In this town" script must
+have all five rungs:
+
+1. **Rule with physics.** One sentence anyone can picture, plus the mechanism that makes it funny on repeat:
+   "every secret you say out loud turns into a mouse; it runs to the person the secret is about; big secret = big
+   mouse." A rule alone ("walking is illegal") is not a machine: give it a consequence that escalates.
+2. **Personal stake.** The narrator is IN the story with something to lose. A tour guide has no reason to reach
+   the ending, and neither does the viewer.
+3. **Escalation ladder.** The rule fires 3-4 times with a visibly rising cost, countable on screen: tiny mouse ->
+   freezes in 10 steps -> 20 -> 30 -> horse-sized. Each attempt must visibly top the last. No flat repeats.
+4. **Planted details.** 2-3 small, specific, funny details early that all get used later. Plant = payoff. Never
+   mention a detail twice without paying it off.
+5. **Button ending.** Not a slogan. Land on the emotional twist, then one last joke that calls back a planted
+   detail ("It hasn't chased a mouse since."). The final line should make people laugh or say "ohhh", then stop.
+   - Bad: "Welcome to Maple Hill. Keep up." (slogan, no payoff)
+   - Good: the rule turns on the narrator, or a planted detail returns, or the town reacts to the twist.
+
+**Ending checklist (run before voicing):**
+- Does the last line pay off something planted in the first half? If not, rewrite it.
+- Does the twist change what the viewer thought the rule was for?
+- Is there a final joke AFTER the emotional beat (the button)? No button = no rewatch/share.
+- Is the narrator personally affected by the ending? "And that's the town" is not an ending.
+- Length: 55-100 s is fine when the ladder is rising; 40 s is fine only if every rung is present. Never pad
+  with more examples of the same gag.
+
+## 0e. Making and keeping new sets
 
 When no set in `core/setinfo.py` or `render/setlib/*.json` fits the line's place, build one:
 
@@ -88,7 +115,7 @@ When no set in `core/setinfo.py` or `render/setlib/*.json` fits the line's place
 
 Saved sets: `north_pole` (Santa's Workshop, snow, tree, sleigh, reindeer).
 
-## 0e. Characters
+## 0f. Characters
 
 `python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in real
 catalogue clothing:
@@ -136,8 +163,8 @@ built fresh: actors, moves, shots and extras. Times in builders are absolute vid
 
 - Coordinates are in studs. Actors stay near the origin, inside `setinfo.get(set)["stage"]`. The default camera sits
   on the +y side.
-- In `school_front` the road and the school are behind the actors (−y). In `school_hall` the hallway runs along x,
-  with lockers at y = ±7.7.
+- In `school_front` the road and the school are behind the actors (âˆ’y). In `school_hall` the hallway runs along x,
+  with lockers at y = Â±7.7.
 - Indoor sets cut away any wall the camera is behind, so every shot angle works inside.
 
 ### Background life (moves/crowd.py)
@@ -273,7 +300,7 @@ actor and the distance to the camera.
    This tightens pauses, applies a mild speed-up, times every word with faster-whisper, and re-stages the plan on
    the new words (every "wN" maps to the matching translated word).
 4. Run `python make_video.py check` and then `final` on the new clip. Captions come out in the new language
-   (Fredoka covers accents, and ¿ ¡ are stripped).
+   (Fredoka covers accents, and Â¿ Â¡ are stripped).
 
 Without `--retime`, dub.py keeps the original frames and squeezes the dub into the original cuts. Only use that when
 the translation runs within about 15 % of the original length.
@@ -355,7 +382,7 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
   - Frame it with spot shots (`"on": {"x", "y"}`) or on the kid with the giant behind. Never use `wide` on the
     giant box from the side: the camera ends up inside a wall.
 - **Props**:
-  - `maze_door`: a gate leaf. It slides from x ±10.6 to ±3.7 at y -15.5.
+  - `maze_door`: a gate leaf. It slides from x Â±10.6 to Â±3.7 at y -15.5.
   - `maze_slab`: a moving wall segment.
   - `door_leaf`: hinged at its x 0 edge. Swing it with a path yaw of -100.
   - The rest: `statue_broken`, `puddle`, `fallen_slab`, `map_paper` (hand), `map_stack`, `map_pile`,
@@ -428,7 +455,7 @@ inside a wall or counter). Then:
 ## 7. Translated versions (dubs)
 
 A dub reuses the finished clip's staging and its music (never regenerate the music). Make `bounce/clips/<name>_es/`
-with `beats_es.json`: `{"source": "<name>", "lang": "es", "signs": {"3 DAYS": "3 DÍAS"}, "beats": [one translated line
+with `beats_es.json`: `{"source": "<name>", "lang": "es", "signs": {"3 DAYS": "3 DÃAS"}, "beats": [one translated line
 per source beat]}`. Put the same narrator's translated voice at `audio/vo_raw.mp3` (or pick a voice that speaks that language in
 settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster-whisper`), then:
 
