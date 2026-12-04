@@ -43,9 +43,11 @@ jobs:
         run: |
           python3 make_video.py new town_questions --text "$(cat cloud/script.txt)"
           cp cloud/plan.json bounce/clips/town_questions/plan.json
+          mkdir -p bounce/clips/town_questions/audio
+          cp cloud/voice/vo_raw.mp3 bounce/clips/town_questions/audio/vo_raw.mp3
+          cp cloud/voice/timings.json bounce/clips/town_questions/timings.json
           # Blender on a headless runner has no GPU: use Cycles CPU.
           sed -i 's/scene.render.engine = "BLENDER_EEVEE_NEXT"/scene.render.engine = "CYCLES"/' bounce/render/blender_render.py
-          python3 make_video.py voice town_questions --target 55
           python3 make_video.py check town_questions || true
           python3 make_video.py final town_questions
 
