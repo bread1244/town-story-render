@@ -12,7 +12,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "0 2 * * *" # 09:00 Asia/Bangkok
+    - cron: "0 22 * * *" # 05:00 WIB
 
 permissions:
   contents: write
