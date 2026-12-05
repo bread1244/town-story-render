@@ -1,0 +1,414 @@
+{
+  "cast": {
+    "kid": "red"
+  },
+  "beats": [
+    {
+      "text": "In this town, every lie makes your nose grow.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "jump",
+          "height": 3.5,
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        }
+      ],
+      "scales": {
+        "kid": 1.0
+      }
+    },
+    {
+      "text": "One lie, one inch.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.2
+      }
+    },
+    {
+      "text": "I told my mom I brushed my teeth.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "hold",
+          "item": "toothbrush",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "loop",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        }
+      ],
+      "scales": {
+        "kid": 1.2
+      },
+      "props": [
+        {
+          "prop": "toothbrush",
+          "name": "toothbrush",
+          "pos": [2.0, 1.0, 0.0]
+        }
+      ]
+    },
+    {
+      "text": "My nose grew an inch.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.3
+      }
+    },
+    {
+      "text": "I told my teacher I did my homework.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        }
+      ],
+      "scales": {
+        "kid": 1.3
+      },
+      "props": [
+        {
+          "prop": "homework",
+          "name": "homework",
+          "pos": [2.0, 1.0, 0.0]
+        }
+      ]
+    },
+    {
+      "text": "Another inch.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.4
+      }
+    },
+    {
+      "text": "I told the mayor I didn't eat the cookies.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "eat",
+          "item": "cookies",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        }
+      ],
+      "scales": {
+        "kid": 1.4
+      },
+      "props": [
+        {
+          "prop": "cookie_jar",
+          "name": "cookies",
+          "pos": [2.0, 1.0, 0.0]
+        }
+      ]
+    },
+    {
+      "text": "My nose hit the ceiling.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "I told grandma I loved her cooking.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "My nose went through the roof.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.8
+      }
+    },
+    {
+      "text": "Now I can't fit through the door.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 2.0
+      }
+    },
+    {
+      "text": "Please stop lying.",
+      "set": "bedroom",
+      "life": [0, 0],
+      "place": {
+        "kid": [0, 1, 0]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 2.0
+      }
+    }
+  ]
+}
