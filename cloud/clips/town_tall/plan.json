@@ -1,0 +1,1758 @@
+{
+  "cast": {
+    "kid": "red",
+    "jax": "jax",
+    "grandma": "grandma",
+    "mayor": "mayor",
+    "lunchlady": "lunchlady"
+  },
+  "beats": [
+    {
+      "text": "In this town, every compliment makes you taller.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          2.8,
+          0
+        ],
+        "jax": [
+          -4.0,
+          0,
+          90
+        ],
+        "grandma": [
+          4.0,
+          0,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "jump",
+          "height": 3.6,
+          "at": "w0"
+        },
+        {
+          "who": "jax",
+          "do": "high_five",
+          "to": "grandma",
+          "at": "w2"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w3"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "One compliment, one foot. No exceptions.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "point",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "signs": [
+        {
+          "text": "1 COMPLIMENT = 1 FOOT",
+          "over": "kid",
+          "z": 8.2,
+          "show": "w0",
+          "color": "#facc15",
+          "size": 0.85
+        }
+      ]
+    },
+    {
+      "text": "I'm the shortest kid in Maple Hill.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ],
+        "jax": [
+          -2.6,
+          1,
+          60
+        ],
+        "grandma": [
+          2.6,
+          1,
+          -60
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w0"
+        },
+        {
+          "who": "jax",
+          "do": "look",
+          "at": "w3"
+        },
+        {
+          "who": "grandma",
+          "do": "look",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "kid",
+            "jax",
+            "grandma"
+          ],
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "fov": 32
+        }
+      ]
+    },
+    {
+      "text": "I can't reach the top shelf.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          8.2,
+          -6.5,
+          90
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "jump",
+          "height": 1.6,
+          "at": "w4"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "sad",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "fov": 50
+        }
+      ],
+      "props": [
+        {
+          "prop": "cookie_jar",
+          "name": "cookie jar",
+          "pos": [
+            10.6,
+            -6.5,
+            8.12
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Everyone high-fives over my head.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          2.5,
+          0
+        ],
+        "jax": [
+          -4.0,
+          0,
+          90
+        ],
+        "grandma": [
+          4.0,
+          0,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "high_five",
+          "to": "grandma",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "Even the dog.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": {
+            "x": 2.2,
+            "y": 3.0
+          },
+          "size": "medium",
+          "height": "ground",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "turkeys": [
+        {
+          "id": "dog",
+          "at": [
+            2.2,
+            3.0,
+            0
+          ],
+          "style": "dog",
+          "show": "w0",
+          "walk": [
+            [
+              "w1",
+              3.0,
+              2.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "text": "So I waited for one compliment.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "pose",
+          "pose": "neutral",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "My friend Jax said, \"Nice shoes.\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ],
+        "jax": [
+          -4.0,
+          1,
+          70
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "point",
+          "at": "w4"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "joy",
+          "at": "w5"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ]
+    },
+    {
+      "text": "I grew a foot.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ],
+        "jax": [
+          -5.0,
+          1,
+          70
+        ],
+        "grandma": [
+          5.0,
+          1,
+          -70
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 1.6,
+          "dur": 0.35,
+          "at": "w0"
+        },
+        {
+          "who": "jax",
+          "do": "shock",
+          "at": "w1"
+        },
+        {
+          "who": "grandma",
+          "do": "shock",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w3"
+        }
+      ]
+    },
+    {
+      "text": "My shoes exploded.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "ground",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      },
+      "sfx": [
+        [
+          "pop",
+          "w1",
+          0.9
+        ]
+      ]
+    },
+    {
+      "text": "I had to walk home in my socks.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          -2.0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "walk",
+          "to": [
+            2.0,
+            4.0
+          ],
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "follow": true
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "I high-fived the doorframe. With my face.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          -6.0,
+          5.0,
+          90
+        ],
+        "jax": [
+          -2.0,
+          0.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "high_five",
+          "to": "jax",
+          "at": "w1"
+        },
+        {
+          "who": "kid",
+          "do": "fall_back",
+          "at": "w5"
+        },
+        {
+          "who": "jax",
+          "do": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "Then grandma said, \"You're getting so tall.\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          0,
+          0
+        ],
+        "grandma": [
+          5.0,
+          2,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "grandma",
+          "do": "point",
+          "xy": [
+            0,
+            1
+          ],
+          "at": "w3"
+        },
+        {
+          "who": "grandma",
+          "do": "face",
+          "face": "joy",
+          "at": "w4"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "happy",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "kid",
+            "grandma"
+          ],
+          "size": "group",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "fov": 56
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "Another foot.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 1.9,
+          "dur": 0.35,
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w1"
+        }
+      ],
+      "scales": {
+        "kid": 1.6
+      }
+    },
+    {
+      "text": "The ceiling cut my hair.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w5"
+        }
+      ],
+      "scales": {
+        "kid": 1.9
+      },
+      "sfx": [
+        [
+          "wood_knock",
+          "w2",
+          0.8
+        ]
+      ]
+    },
+    {
+      "text": "I looked like a broom.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          1,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "pain",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.9
+      }
+    },
+    {
+      "text": "So I went outside. Bad idea.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          -1.0,
+          -8.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "walk",
+          "to": [
+            0.0,
+            2.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "follow": true
+        }
+      ],
+      "scales": {
+        "kid": 1.9
+      }
+    },
+    {
+      "text": "The whole town saw me.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          2,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 1.9
+      },
+      "followers": [
+        {
+          "leader": "kid",
+          "n": 8,
+          "cols": 4,
+          "gap": 4.0,
+          "row": 4.0,
+          "back": 10,
+          "avatars": [
+            "ben",
+            "mia",
+            "dex",
+            "lily",
+            "kai",
+            "milo",
+            "nora",
+            "pip",
+            "rosa",
+            "skye"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "\"Looking good!\" \"So tall!\" \"Great posture!\" \"Nice kneecaps!\"",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          2,
+          0
+        ],
+        "jax": [
+          -8.5,
+          2,
+          45
+        ],
+        "grandma": [
+          8.5,
+          2,
+          -45
+        ],
+        "mayor": [
+          -5,
+          9,
+          160
+        ],
+        "lunchlady": [
+          5,
+          9,
+          -160
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 2.2,
+          "dur": 0.3,
+          "at": "w0"
+        },
+        {
+          "who": "jax",
+          "do": "wave",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 2.45,
+          "dur": 0.3,
+          "at": "w2"
+        },
+        {
+          "who": "grandma",
+          "do": "wave",
+          "at": "w2"
+        },
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 2.7,
+          "dur": 0.3,
+          "at": "w4"
+        },
+        {
+          "who": "mayor",
+          "do": "wave",
+          "at": "w4"
+        },
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 2.95,
+          "dur": 0.3,
+          "at": "w6"
+        },
+        {
+          "who": "lunchlady",
+          "do": "wave",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w7"
+        },
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        },
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 4
+        }
+      ],
+      "scales": {
+        "kid": 1.9
+      },
+      "followers": [
+        {
+          "leader": "kid",
+          "n": 8,
+          "cols": 4,
+          "gap": 4.0,
+          "row": 4.0,
+          "back": 10,
+          "avatars": [
+            "ben",
+            "mia",
+            "dex",
+            "lily",
+            "kai",
+            "milo",
+            "nora",
+            "pip",
+            "rosa",
+            "skye"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Four compliments. Four feet. I went through the roof.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -20,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "jump",
+          "height": 3.0,
+          "at": "w5"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 25,
+          "at": 0,
+          "pose_at": "w8"
+        }
+      ],
+      "scales": {
+        "kid": 2.95
+      }
+    },
+    {
+      "text": "The roof is now a belt.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -20,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "point",
+          "xy": [
+            0,
+            -26
+          ],
+          "at": "w3"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "ground",
+          "az": 20,
+          "at": 0,
+          "pose_at": "w5"
+        }
+      ],
+      "scales": {
+        "kid": 2.95
+      }
+    },
+    {
+      "text": "A very expensive belt.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "grin",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "nod",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 2.95
+      }
+    },
+    {
+      "text": "And nobody stops.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "shock",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        }
+      ],
+      "scales": {
+        "kid": 2.95
+      },
+      "followers": [
+        {
+          "leader": "kid",
+          "n": 8,
+          "cols": 4,
+          "gap": 4.0,
+          "row": 4.0,
+          "back": 10,
+          "avatars": [
+            "ben",
+            "mia",
+            "dex",
+            "lily",
+            "kai",
+            "milo",
+            "nora",
+            "pip",
+            "rosa",
+            "skye"
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Compliments are free. They're polite. They're legally required on Tuesdays.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ],
+        "mayor": [
+          0,
+          8,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "wave",
+          "at": "w5"
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mayor",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 0
+        },
+        {
+          "on": "mayor",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 5
+        }
+      ],
+      "scales": {
+        "kid": 2.95
+      },
+      "signs": [
+        {
+          "text": "TUESDAY = COMPLIMENT DAY",
+          "over": "mayor",
+          "z": 7.5,
+          "show": "w6",
+          "color": "#facc15",
+          "size": 0.8
+        }
+      ]
+    },
+    {
+      "text": "I'm sixty feet tall.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": 0.36,
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w3",
+          "fov": 65
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      }
+    },
+    {
+      "text": "My head is in the clouds. Literally.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w2"
+        },
+        {
+          "who": "kid",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w5",
+          "fov": 42
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      }
+    },
+    {
+      "text": "I can finally reach the top shelf.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "point",
+          "xy": [
+            4.6,
+            -6
+          ],
+          "at": "w4"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "kid",
+            "prop:shelf"
+          ],
+          "size": "group",
+          "height": "chest",
+          "az": 0,
+          "at": 0,
+          "fov": 40
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      },
+      "props": [
+        {
+          "pos": [
+            4.6,
+            -6.0,
+            0.0
+          ],
+          "size": [
+            0.4,
+            0.4,
+            16.0
+          ],
+          "color": "#8a5a33",
+          "name": "pole"
+        },
+        {
+          "pos": [
+            4.6,
+            -6.0,
+            16.0
+          ],
+          "size": [
+            3.0,
+            1.2,
+            0.4
+          ],
+          "color": "#8a5a33",
+          "name": "shelf"
+        },
+        {
+          "prop": "cookie_jar",
+          "name": "cookie jar",
+          "pos": [
+            4.6,
+            -6.0,
+            16.4
+          ]
+        }
+      ]
+    },
+    {
+      "text": "I grabbed grandma's cookie jar.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "point",
+          "xy": [
+            4.6,
+            -6
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "prop:shelf",
+            "prop:cookie jar"
+          ],
+          "size": "group",
+          "height": 16.6,
+          "az": 0,
+          "at": 0,
+          "fov": 40
+        },
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "chest",
+          "az": 0,
+          "at": 2
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      },
+      "props": [
+        {
+          "pos": [
+            4.6,
+            -6.0,
+            0.0
+          ],
+          "size": [
+            0.4,
+            0.4,
+            16.0
+          ],
+          "color": "#8a5a33",
+          "name": "pole"
+        },
+        {
+          "pos": [
+            4.6,
+            -6.0,
+            16.0
+          ],
+          "size": [
+            3.0,
+            1.2,
+            0.4
+          ],
+          "color": "#8a5a33",
+          "name": "shelf"
+        },
+        {
+          "prop": "cookie_jar",
+          "name": "cookie jar",
+          "pos": [
+            4.6,
+            -6.0,
+            16.4
+          ]
+        }
+      ]
+    },
+    {
+      "text": "The mayor looked up and said, \"Nice reach.\"",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ],
+        "mayor": [
+          5.5,
+          -1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "point",
+          "xy": [
+            0,
+            -6
+          ],
+          "at": "w5"
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "joy",
+          "at": "w6"
+        },
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": [
+            "kid",
+            "mayor"
+          ],
+          "size": "wide",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "fov": 36
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      }
+    },
+    {
+      "text": "I grew again.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ],
+        "mayor": [
+          6.5,
+          -1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 3.6,
+          "dur": 0.35,
+          "at": "w0"
+        },
+        {
+          "who": "mayor",
+          "do": "shock",
+          "at": "w1"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w2"
+        }
+      ],
+      "scales": {
+        "kid": 3.3
+      }
+    },
+    {
+      "text": "So yeah. The view from up here is incredible.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w2"
+        },
+        {
+          "who": "kid",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "high",
+          "az": 30,
+          "at": 0,
+          "pose_at": "w8",
+          "fov": 50
+        }
+      ],
+      "scales": {
+        "kid": 3.6
+      }
+    },
+    {
+      "text": "Everyone keeps saying so.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "look",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": 0.4,
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w7",
+          "fov": 72
+        }
+      ],
+      "scales": {
+        "kid": 3.6
+      },
+      "followers": [
+        {
+          "leader": "kid",
+          "n": 8,
+          "cols": 4,
+          "gap": 4.0,
+          "row": 4.0,
+          "back": 10,
+          "avatars": [
+            "ben",
+            "mia",
+            "dex",
+            "lily",
+            "kai",
+            "milo",
+            "nora",
+            "pip",
+            "rosa",
+            "skye"
+          ]
+        }
+      ],
+      "signs": [
+        {
+          "text": "NICE VIEW",
+          "pos": [
+            3.6,
+            -6.0,
+            19.4
+          ],
+          "show": "w1",
+          "color": "#facc15",
+          "size": 1.0
+        }
+      ]
+    },
+    {
+      "text": "Please stop saying so.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "kid": [
+          0,
+          -6,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "kid",
+          "do": "shock",
+          "at": "w0"
+        },
+        {
+          "who": "kid",
+          "do": "grow",
+          "to": 3.9,
+          "dur": 0.3,
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "kid",
+          "size": "medium",
+          "height": "ground",
+          "az": 0,
+          "at": 0,
+          "pose_at": "w3"
+        }
+      ],
+      "scales": {
+        "kid": 3.6
+      }
+    }
+  ]
+}
