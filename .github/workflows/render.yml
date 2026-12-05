@@ -33,6 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       clip: ${{ steps.pick.outputs.clip }}
+      has_video: ${{ steps.pre.outputs.has_video }}
     steps:
       - uses: actions/checkout@v4
       - name: Pick the clip
@@ -40,10 +41,21 @@ jobs:
         env:
           REQUESTED_CLIP: ${{ inputs.clip }}
         run: python3 cloud/next_clip.py
+      - name: Is the video pre-rendered?
+        id: pre
+        env:
+          CLIP: ${{ steps.pick.outputs.clip }}
+        run: |
+          if [ -n "$CLIP" ] && [ -s "cloud/clips/$CLIP/out.mp4" ]; then
+            echo "has_video=true" >> "$GITHUB_OUTPUT"
+            echo "$CLIP: pre-rendered, cloud only uploads"
+          else
+            echo "has_video=false" >> "$GITHUB_OUTPUT"
+          fi
 
   plan:
     needs: pick
-    if: needs.pick.outputs.clip != ''
+    if: needs.pick.outputs.clip != '' && needs.pick.outputs.has_video != 'true'
     runs-on: ubuntu-latest
     outputs:
       segs: ${{ steps.segs.outputs.segs }}
@@ -67,7 +79,7 @@ jobs:
 
   render:
     needs: [pick, plan]
-    if: needs.pick.outputs.clip != ''
+    if: needs.pick.outputs.clip != '' && needs.pick.outputs.has_video != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
@@ -146,13 +158,16 @@ jobs:
 
   assemble:
     needs: [pick, plan, render]
-    if: needs.pick.outputs.clip != '' && needs.render.result == 'success'
+    if: |
+      needs.pick.outputs.clip != '' &&
+      (needs.pick.outputs.has_video == 'true' || needs.render.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
       - name: Install FFmpeg and Python packages
+        if: needs.pick.outputs.has_video != 'true'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
@@ -172,13 +187,23 @@ jobs:
           cp cloud/clips/$CLIP/audio/vo.wav "bounce/clips/$CLIP/audio/vo.wav"
           cp cloud/clips/$CLIP/audio/music.mp3 "bounce/clips/$CLIP/audio/music.mp3"
 
+      - name: Use the pre-rendered video
+        if: needs.pick.outputs.has_video == 'true'
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          cp "cloud/clips/$CLIP/out.mp4" "bounce/clips/$CLIP/out.mp4"
+          test -s "bounce/clips/$CLIP/out.mp4"
+
       - name: Download all beat frames
+        if: needs.pick.outputs.has_video != 'true'
         uses: actions/download-artifact@v4
         with:
           pattern: seg-*
           path: artifacts
 
       - name: Put the beats in order
+        if: needs.pick.outputs.has_video != 'true'
         env:
           CLIP: ${{ needs.pick.outputs.clip }}
         run: |
@@ -194,6 +219,7 @@ jobs:
           echo "assembled $n beats"
 
       - name: Captions, sound and encode
+        if: needs.pick.outputs.has_video != 'true'
         env:
           CLIP: ${{ needs.pick.outputs.clip }}
         run: |
