@@ -30,6 +30,7 @@ ap.add_argument("--samples", type=int, default=12)
 ap.add_argument("--quality", default=None)
 ap.add_argument("--segs", default=None)
 ap.add_argument("--only-post", action="store_true")
+ap.add_argument("--render-only", action="store_true", help="render the selected segments and stop (cloud matrix)")
 ap.add_argument("--ambience", action="store_true", help="add per-set ambience beds (off by default: user 2026-11-18)")
 ap.add_argument("--jobs", type=int, default=3, help="segments rendered at the same time")
 ap.add_argument("--grade", default="vivid", help="colour grade preset from grade.py, or none")
@@ -49,6 +50,13 @@ if not args.only_post:
 
     def render_seg(i):
         out = os.path.join(clip, "segs", str(i))
+        # resume: a segment whose frame count already matches is kept (run.py wipes frames otherwise)
+        _f0, _f1 = story.frames_of(story.SEGMENTS[i][1], story.SEGMENTS[i][2])
+        _fdir = os.path.join(out, "frames")
+        _have = len(glob.glob(os.path.join(_fdir, "*.png"))) if os.path.isdir(_fdir) else 0
+        if _have == _f1 - _f0 and os.path.exists(os.path.join(out, "bake.json")):
+            print("segment %d %s cached (%d frames)" % (i, story.SEGMENTS[i][0], _have), flush=True)
+            return True
         cmd = [sys.executable, os.path.join(B, "run.py"), os.path.join(clip, "story.py"), "--fps", str(FPS),
                "--res", args.res, "--samples", str(args.samples), "--sheet-only", "--out", out]
         if args.quality:
@@ -65,6 +73,8 @@ if not args.only_post:
         results = list(ex.map(render_seg, segs))
     if not all(results):
         sys.exit(1)
+    if args.render_only:                     # cloud matrix: this job owns only its segments
+        sys.exit(0)
 
 # ------------------------------------------------------------------ 2. join frames
 fdir = os.path.join(clip, "frames")

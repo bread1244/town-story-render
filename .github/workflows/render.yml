@@ -25,6 +25,8 @@ env:
   RENDER_ENGINE: cycles
   BLENDER_VERSION: 4.4.3
   LIBGL_ALWAYS_SOFTWARE: "1"
+  RES: 720x1280
+  SAMPLES: "8"
 
 jobs:
   pick:
@@ -39,11 +41,40 @@ jobs:
           REQUESTED_CLIP: ${{ inputs.clip }}
         run: python3 cloud/next_clip.py
 
-  render:
+  plan:
     needs: pick
     if: needs.pick.outputs.clip != ''
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    outputs:
+      segs: ${{ steps.segs.outputs.segs }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: List the beats to render
+        id: segs
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          clip = os.environ["CLIP"]
+          path = "cloud/clips/%s/plan.json" % clip
+          beats = json.load(open(path, encoding="utf-8-sig"))["beats"]
+          segs = list(range(len(beats)))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("segs=" + json.dumps(segs) + "\n")
+          print("%s: %d beats -> %d parallel render jobs" % (clip, len(beats), len(segs)))
+          PY
+
+  render:
+    needs: [pick, plan]
+    if: needs.pick.outputs.clip != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        seg: ${{ fromJson(needs.plan.outputs.segs) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -70,14 +101,12 @@ jobs:
           python3 -m pip install -q -r requirements.txt -r cloud/requirements.txt
 
       - name: Configure settings
-        env:
-          CLIP: ${{ needs.pick.outputs.clip }}
         run: |
           python3 - <<'PY'
           import json, os
           d = json.load(open("settings.example.json"))
           d["blender"] = os.path.abspath("blender-%s-linux-x64/blender" % os.environ["BLENDER_VERSION"])
-          d["render_jobs"] = 4
+          d["render_jobs"] = 1
           d["voice"]["provider"] = "kokoro"  # never used: the voice is pre-generated
           json.dump(d, open("settings.json", "w"), indent=2)
           PY
@@ -100,22 +129,82 @@ jobs:
           cp cloud/clips/$CLIP/audio/vo.wav "bounce/clips/$CLIP/audio/vo.wav"
           cp cloud/clips/$CLIP/audio/music.mp3 "bounce/clips/$CLIP/audio/music.mp3"
 
-      - name: Check the plan
-        env:
-          CLIP: ${{ needs.pick.outputs.clip }}
-        run: python3 make_video.py check "$CLIP" || true
-
-      - name: Render the final
+      - name: Render beat ${{ matrix.seg }}
         env:
           CLIP: ${{ needs.pick.outputs.clip }}
         run: |
-          python3 make_video.py final "$CLIP" --jobs 4
+          python3 bounce/tools/story_render.py "bounce/clips/$CLIP" \
+            --segs ${{ matrix.seg }} --render-only \
+            --res "$RES" --samples "$SAMPLES" --quality final --jobs 1
+
+      - name: Upload frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.seg }}
+          path: bounce/clips/${{ needs.pick.outputs.clip }}/segs/${{ matrix.seg }}
+          retention-days: 1
+
+  assemble:
+    needs: [pick, plan, render]
+    if: needs.pick.outputs.clip != '' && needs.render.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install FFmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --upgrade pip -q
+          python3 -m pip install -q -r requirements.txt -r cloud/requirements.txt
+
+      - name: Stage the clip
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          set -e
+          mkdir -p "bounce/clips/$CLIP/audio"
+          cp cloud/clips/$CLIP/script.txt "bounce/clips/$CLIP/script.txt"
+          cp cloud/clips/$CLIP/plan.json "bounce/clips/$CLIP/plan.json"
+          cp cloud/clips/$CLIP/story.py "bounce/clips/$CLIP/story.py"
+          cp cloud/clips/$CLIP/timings.json "bounce/clips/$CLIP/timings.json"
+          cp cloud/clips/$CLIP/audio/vo.wav "bounce/clips/$CLIP/audio/vo.wav"
+          cp cloud/clips/$CLIP/audio/music.mp3 "bounce/clips/$CLIP/audio/music.mp3"
+
+      - name: Download all beat frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: seg-*
+          path: artifacts
+
+      - name: Put the beats in order
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          set -e
+          shopt -s nullglob
+          n=0
+          for d in artifacts/seg-*; do
+            i=${d##*seg-}
+            mkdir -p "bounce/clips/$CLIP/segs/$i"
+            cp -r "$d"/* "bounce/clips/$CLIP/segs/$i/"
+            n=$((n+1))
+          done
+          echo "assembled $n beats"
+
+      - name: Captions, sound and encode
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          python3 bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post \
+            --res "$RES" --samples "$SAMPLES" --quality final
           test -s "bounce/clips/$CLIP/out.mp4"
 
       - name: Upload the artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ needs.pick.outputs.clip }}
+          name: final-${{ needs.pick.outputs.clip }}
           path: bounce/clips/${{ needs.pick.outputs.clip }}/out.mp4
 
       - name: Upload to YouTube
