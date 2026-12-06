@@ -1,10 +1,12 @@
 """Pick the next clip to render (queue order minus already-posted). Prints the name, writes GITHUB_OUTPUT."""
+import datetime
 import json
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CLOUD = os.path.join(ROOT, "cloud")
+WIB = datetime.timezone(datetime.timedelta(hours=7))   # Asia/Jakarta, no DST
 
 
 def load(path, default):
@@ -23,7 +25,21 @@ requested = (os.environ.get("REQUESTED_CLIP") or "").strip()
 if requested:
     name = requested
 else:
-    name = next((c for c in queue.get("order", []) if c not in done), "")
+    today = datetime.datetime.now(WIB).date()
+    already = []
+    for p in posted.get("posted", []):
+        try:
+            at = datetime.datetime.fromisoformat(str(p.get("at", "")).replace("Z", "+00:00"))
+            if at.tzinfo is None:
+                at = at.replace(tzinfo=datetime.timezone.utc)
+            if at.astimezone(WIB).date() == today:
+                already.append(p)
+        except ValueError:
+            pass
+    name = "" if already else next((c for c in queue.get("order", []) if c not in done), "")
+    if already:
+        print("already posted today (%s): %s" % (today, already[-1].get("name")), file=sys.stderr)
+
 
 if name and not os.path.isdir(os.path.join(CLOUD, "clips", name)):
     sys.exit("clip folder not found: cloud/clips/%s" % name)

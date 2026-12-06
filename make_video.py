@@ -139,9 +139,32 @@ def _hook_action(S, secs=1.0, fps=24):
     return ok, "people move max %.1f studs, props %.1f, size change %.2f" % (people, props, size)
 
 
+def _prop_name_problems(plan):
+    """Prop kinds the plan asks Blender to build must exist in proplib (a typo here passes staging but crashes the
+    renderer with KeyError, e.g. "cookies" instead of "cookie"). proplib itself imports bmesh, so read its name
+    list from the source instead of importing it."""
+    src = open(os.path.join(B, "render", "proplib.py"), encoding="utf-8").read()
+    m = re.search(r"BUILDERS\s*=.{0,200}?in\s*\((.*?)\)\.split\(\)", src, re.S)
+    valid = set()
+    if m:
+        valid = set(" ".join(re.findall(r'"([^"]*)"', m.group(1))).split())
+    valid |= {"phone", "camera"}
+    bad = []
+    for i, b in enumerate(plan.get("beats", [])):
+        for pr in b.get("props", []):
+            kind = pr.get("prop")
+            if kind and kind not in valid:
+                bad.append((i, "props", kind))
+        for d in b.get("do", []):
+            if d.get("do") in ("hold", "eat", "give", "draw") and d.get("item"):
+                if d["item"] not in valid:
+                    bad.append((i, "do:%s" % d["do"], d["item"]))
+    return bad
+
+
 def cmd_check(a):
     """Build every beat without rendering. Problems: collisions, a hook with no motion in its first second,
-    shots longer than 3 s, unknown sets."""
+    shots longer than 3 s, unknown sets, prop names Blender cannot build."""
     d = clip_dir(a.name)
     sys.path[:0] = [os.path.join(B, "core"), os.path.join(B, "moves"), os.path.join(B, "camera")]
     import setinfo
@@ -160,6 +183,15 @@ def cmd_check(a):
                 print("beat %2d picture waiver %r: %s   <- show the user" % (i, word, why))
             for x in warn:
                 print("beat %2d picture warning: %s" % (i, x))
+        plan = json.load(open(pp, encoding="utf8"))
+        seen = set()
+        for i, where, kind in _prop_name_problems(plan):
+            if (i, kind) in seen:
+                continue
+            seen.add((i, kind))
+            bad += 1
+            print("beat %2d PROP: %s uses %r, which Blender cannot build (the render would crash with KeyError)"
+                  % (i, where, kind))
     for i, seg in enumerate(st.SEGMENTS):
         name, t0, t1, set_name = seg[:4]
         os.environ["SEG"] = str(i)
@@ -185,6 +217,7 @@ def cmd_check(a):
             print("    - " + m)
         bad += len(msgs)
     print("\n%d problem(s)" % bad)
+    return bad
 
 
 def _render(a, extra):
@@ -208,7 +241,7 @@ def cmd_demo(a):
     cmd_check(a)
     print("3/3 drawing the video (about 1-5 minutes)...")
     if a.final:
-        _render(a, ["--res", "1080x1920", "--samples", "16", "--quality", "final", "--jobs", a.jobs])
+        _render(a, ["--res", "720x1280", "--samples", "8", "--quality", "final", "--jobs", a.jobs])
     else:
         _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
     print()
@@ -255,12 +288,12 @@ def main():
     elif a.cmd == "voice":
         cmd_voice(a)
     elif a.cmd == "check":
-        cmd_check(a)
+        sys.exit(1 if cmd_check(a) else 0)
     elif a.cmd == "preview":
         _render(a, ["--res", "540x960", "--samples", "8", "--jobs", "4"])
         subprocess.run([sys.executable, os.path.join(B, "tools", "frame_qc.py"), clip_dir(a.name)])
     elif a.cmd == "final":
-        _render(a, ["--res", "1080x1920", "--samples", "16", "--quality", "final", "--jobs", a.jobs])
+        _render(a, ["--res", "720x1280", "--samples", "8", "--quality", "final", "--jobs", a.jobs])
     elif a.cmd == "dub":
         cmd_dub(a)
     elif a.cmd == "post":

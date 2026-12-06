@@ -12,7 +12,9 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "0 22 * * *" # 05:00 WIB
+    - cron: "0 22 * * *"   # 05:00 WIB — main run
+    - cron: "0 0 * * *"    # 07:00 WIB — retry if the 5 AM run was skipped/delayed/failed
+    - cron: "0 2 * * *"    # 09:00 WIB — last retry (next_clip skips if today's video already posted)
 
 permissions:
   contents: write
@@ -76,6 +78,41 @@ jobs:
               f.write("segs=" + json.dumps(segs) + "\n")
           print("%s: %d beats -> %d parallel render jobs" % (clip, len(beats), len(segs)))
           PY
+
+      - name: Install FFmpeg and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --upgrade pip -q
+          python3 -m pip install -q -r requirements.txt -r cloud/requirements.txt
+
+      - name: Configure settings
+        run: |
+          python3 - <<'PY'
+          import json
+          d = json.load(open("settings.example.json"))
+          d["voice"]["provider"] = "kokoro"  # never used: the voice is pre-generated
+          json.dump(d, open("settings.json", "w"), indent=2)
+          PY
+
+      - name: Check the staging before the render fan-out
+        env:
+          CLIP: ${{ needs.pick.outputs.clip }}
+        run: |
+          set -e
+          test -f "cloud/clips/$CLIP/plan.json"
+          test -f "cloud/clips/$CLIP/story.py"
+          test -f "cloud/clips/$CLIP/audio/vo.wav"
+          test -f "cloud/clips/$CLIP/audio/music.mp3"
+          test -f "cloud/clips/$CLIP/timings.json"
+          mkdir -p "bounce/clips/$CLIP/audio"
+          cp cloud/clips/$CLIP/script.txt "bounce/clips/$CLIP/script.txt"
+          cp cloud/clips/$CLIP/plan.json "bounce/clips/$CLIP/plan.json"
+          cp cloud/clips/$CLIP/story.py "bounce/clips/$CLIP/story.py"
+          cp cloud/clips/$CLIP/timings.json "bounce/clips/$CLIP/timings.json"
+          cp cloud/clips/$CLIP/audio/vo.wav "bounce/clips/$CLIP/audio/vo.wav"
+          cp cloud/clips/$CLIP/audio/music.mp3 "bounce/clips/$CLIP/audio/music.mp3"
+          python3 make_video.py check "$CLIP"
 
   render:
     needs: [pick, plan]
