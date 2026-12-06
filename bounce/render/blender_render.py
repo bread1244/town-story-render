@@ -210,14 +210,29 @@ for aname, rig in rigs.items():
             except Exception:
                 continue
     m = bsets.mat("nose_%s" % aname, col, 0.5)
-    bpy.ops.mesh.primitive_cone_add(vertices=14, radius1=max(0.16, hw * 0.32), radius2=0.05,
-                                    depth=1.0, location=(0, 0, 0))
-    nose = bpy.context.active_object
+    # build a cone mesh directly (headless-safe: no bpy.ops / view context needed)
+    nv = 14
+    r1 = max(0.16, hw * 0.32)
+    r2 = 0.05
+    verts = []
+    for i in range(nv):                                               # base circle at z=0
+        a = 2 * math.pi * i / nv
+        verts.append((r1 * math.cos(a), r1 * math.sin(a), 0.0))
+    verts.append((0.0, 0.0, 1.0))                                     # tip at z=1
+    faces = [list(range(nv))]                                         # base face
+    tip = nv
+    for i in range(nv):                                               # side faces
+        faces.append([i, (i + 1) % nv, tip])
+    mesh = bpy.data.meshes.new("nose_mesh_%s" % aname)
+    mesh.from_pydata(verts, [], faces)
+    mesh.update()
+    mesh.transform(Matrix.Translation((0, 0, 0.5)))                  # base at origin, tip at +z
+    nose = bpy.data.objects.new("nose_%s" % aname, mesh)
+    scene.collection.objects.link(nose)
     nose.data.materials.append(m)
-    nose.data.transform(Matrix.Translation((0, 0, 0.5)))            # base at the origin, tip at +z
     nose.parent = head
     nose.location = (0.0, front + 0.01, nz)
-    nose.rotation_euler = (math.radians(-90), 0, 0)                 # local +z -> face +y
+    nose.rotation_euler = (math.radians(-90), 0, 0)                  # local +z -> face +y
     nose.scale = (1.0, 1.0, 0.001)
     nose.hide_render = True
     NOSES[aname] = nose
