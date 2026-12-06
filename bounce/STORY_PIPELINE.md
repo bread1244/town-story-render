@@ -1,4 +1,4 @@
-﻿# Story pipeline: script to finished "In this world" Short (bounce engine)
+# Story pipeline: script to finished "In this world" Short (bounce engine)
 
 This is the template every new video follows. The smallest complete example is `examples/demo/` (script.txt +
 plan.json); `python make_video.py demo` renders it. The steps are:
@@ -17,11 +17,11 @@ plan.json); `python make_video.py demo` renders it. The steps are:
 |---|---|
 | animation | Potemer-style spring animation (STYLE.md, ENGINE.md, BOUNCE_ANIMATION_GUIDE.md). Never compromise it. |
 | cuts | A cut or camera change at least every 3 s. Hard cuts. A whoosh only when the place changes. |
-| scenes | **Every line happens in the place the script names.** School â†’ hallway with lockers and kids. Walking to school â†’ sidewalk with the school behind and a bus passing. Cafeteria â†’ counter, trays, lunch lady. "In the mirror" â†’ bedroom with a real mirror. |
+| scenes | **Every line happens in the place the script names.** School → hallway with lockers and kids. Walking to school → sidewalk with the school behind and a bus passing. Cafeteria → counter, trays, lunch lady. "In the mirror" → bedroom with a real mirror. |
 | fullness | Backgrounds are never empty. Extras walk the lanes and stand in groups (moves/crowd.py), set dressing fills every angle. Skip extras only where it makes no sense (alone in a bedroom, at night). |
-| captions | ONE word at a time, lowercase. Fredoka Bold, white, thick black outline, soft shadow, pop-in. Cap height 34/540 of the width, baseline 61 % down. No speech bubbles. |
+| captions | ONE word at a time, lowercase. Fredoka Bold, white, thick black outline, soft shadow, pop-in. Cap height 28/540 of the width, baseline 65.5 % down (shrink/lower: the old 34/540 at 61 % covered the chest). No speech bubbles. |
 | colour | Vivid but not crunchy: `tools/grade.py` preset `vivid` (v2: slightly brighter, less contrast/saturation than v1). Applied to every frame in post. |
-| music | Instrumental only: no sung words. Check a downloaded track with faster-whisper and cut around any vocals. Bed 21 dB under the voice, ducked under speech. |
+| music | Instrumental only: no sung words. Check a downloaded track with faster-whisper and cut around any vocals. Bed 15 dB under the voice (`MUSIC_DB`), ducked under speech. |
 | sound | Foley on everything visible: footsteps per surface, body falls, cloth, landings. Story accents (sparkle, ding, boing) on the beats. Quality samples only (assets/sfx). **No ambience beds** (street/hallway/park noise reads as hiss): `story_render.py` leaves them out unless `--ambience` is passed. |
 | voice | `python make_video.py voice <name>` makes it from script.txt with the voice in settings.json (free Microsoft voice by default; Kokoro offline; ElevenLabs with a key). A recording at `audio/vo_raw.mp3` always wins. |
 
@@ -65,8 +65,8 @@ The hook is the most important part of the video. It must stop the swipe in the 
 
 In plan.json, the first beat starts its main action at "w0", in frame and close to the camera. `make_video.py check`
 passes the hook if, in the first second, a person moves 2.5+ studs from where they started (run, fall, launch,
-crowd surge), a moving prop with a `path` travels 2.5+ studs (crash, thrown object, vehicle), or a body changes
-size (girth 0.3+). Otherwise it fails the hook and prints what it measured.
+crowd surge), a moving prop with a `path` travels 2.5+ studs (crash, thrown object, vehicle), a body changes
+size (girth 0.3+), or a nose is already 2.5+ studs long. Otherwise it fails the hook and prints what it measured.
 
 ## 0d. Retention: the story ladder (study of R6Rants "Secrets Turn To MICE", 7.4M views, 100 s, 2026-12-04)
 
@@ -75,13 +75,14 @@ have all five rungs:
 
 1. **Rule with physics.** One sentence anyone can picture, plus the mechanism that makes it funny on repeat:
    "every secret you say out loud turns into a mouse; it runs to the person the secret is about; big secret = big
-   mouse." A rule alone ("walking is illegal") is not a machine: give it a consequence that escalates.
-2. **Personal stake.** The narrator is IN the story with something to lose. A tour guide has no reason to reach
-   the ending, and neither does the viewer.
+   mouse." Ours: "walking is illegal" alone is a rule, not a machine. Give it a consequence that escalates.
+2. **Personal stake.** The narrator is IN the story with something to lose (the viral one: his best friend is lost
+   in a blizzard). A tour guide has no reason to reach the ending, and neither does the viewer.
 3. **Escalation ladder.** The rule fires 3-4 times with a visibly rising cost, countable on screen: tiny mouse ->
    freezes in 10 steps -> 20 -> 30 -> horse-sized. Each attempt must visibly top the last. No flat repeats.
-4. **Planted details.** 2-3 small, specific, funny details early that all get used later. Plant = payoff. Never
-   mention a detail twice without paying it off.
+4. **Planted details.** 2-3 small, specific, funny details early (duck nightlight, can't tie shoes, head in a
+   fence "called it a stretch") that all get used later. Plant = payoff. Never mention a detail twice without
+   paying it off.
 5. **Button ending.** Not a slogan. Land on the emotional twist, then one last joke that calls back a planted
    detail ("It hasn't chased a mouse since."). The final line should make people laugh or say "ohhh", then stop.
    - Bad: "Welcome to Maple Hill. Keep up." (slogan, no payoff)
@@ -92,8 +93,25 @@ have all five rungs:
 - Does the twist change what the viewer thought the rule was for?
 - Is there a final joke AFTER the emotional beat (the button)? No button = no rewatch/share.
 - Is the narrator personally affected by the ending? "And that's the town" is not an ending.
-- Length: 55-100 s is fine when the ladder is rising; 40 s is fine only if every rung is present. Never pad
-  with more examples of the same gag.
+- Length: **95-160 s, 420-700 words, 4.0-4.6 words/sec** is the R6Rants benchmark (measured on 9 shorts, 2026-12-06:
+  100-163 s, 427-716 words). 55-95 s is fine when the ladder is tight; 40 s only if every rung is present. Never pad
+  with more examples of the same gag. Run `python make_video.py voice <name> --target <seconds>`: the target is the
+  plan, and `vo_prep` reports the real words/sec.
+- The ladder must be **countable on screen** ("one inch, two inches..."), with a physical gag at each rung and one
+  big visual topping the last. If the count needs a prop to be read (a ruler), build or hold that prop.
+
+## 0d2. Build the asset the premise needs (user rule 2026-12-06)
+
+If a story's premise needs a thing the engine cannot show, **build the thing** in the same pass as the script. Do not
+write around it and do not ship the premise without it. Examples: a growing nose (added 2026-12-06: baked `nose`
+channel -> `nose` verb -> `noses` start map -> a cone parented to the head in blender_render), a ruler, a salad bar
+(`proplib.salad_bar`). Rules:
+- A new attachment gets a baked channel, a plan verb, a start map, a renderer mesh, a picture-check word, and a
+  `_hook_action`/shot-case entry if it can top a gag visibly.
+- A new hand prop goes in `propinfo.PROPS` (size + hand), `proplib.BUILDERS`, and the build function.
+- Check it with a single still (`story_render.py --segs N --render-only`) before writing 30 beats with it. Look for
+  colour, placement, scale and which side is the face.
+
 
 ## 0e. Making and keeping new sets
 
@@ -163,8 +181,8 @@ built fresh: actors, moves, shots and extras. Times in builders are absolute vid
 
 - Coordinates are in studs. Actors stay near the origin, inside `setinfo.get(set)["stage"]`. The default camera sits
   on the +y side.
-- In `school_front` the road and the school are behind the actors (âˆ’y). In `school_hall` the hallway runs along x,
-  with lockers at y = Â±7.7.
+- In `school_front` the road and the school are behind the actors (−y). In `school_hall` the hallway runs along x,
+  with lockers at y = ±7.7.
 - Indoor sets cut away any wall the camera is behind, so every shot angle works inside.
 
 ### Background life (moves/crowd.py)
@@ -300,7 +318,7 @@ actor and the distance to the camera.
    This tightens pauses, applies a mild speed-up, times every word with faster-whisper, and re-stages the plan on
    the new words (every "wN" maps to the matching translated word).
 4. Run `python make_video.py check` and then `final` on the new clip. Captions come out in the new language
-   (Fredoka covers accents, and Â¿ Â¡ are stripped).
+   (Fredoka covers accents, and ¿ ¡ are stripped).
 
 Without `--retime`, dub.py keeps the original frames and squeezes the dub into the original cuts. Only use that when
 the translation runs within about 15 % of the original length.
@@ -382,7 +400,7 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
   - Frame it with spot shots (`"on": {"x", "y"}`) or on the kid with the giant behind. Never use `wide` on the
     giant box from the side: the camera ends up inside a wall.
 - **Props**:
-  - `maze_door`: a gate leaf. It slides from x Â±10.6 to Â±3.7 at y -15.5.
+  - `maze_door`: a gate leaf. It slides from x ±10.6 to ±3.7 at y -15.5.
   - `maze_slab`: a moving wall segment.
   - `door_leaf`: hinged at its x 0 edge. Swing it with a path yaw of -100.
   - The rest: `statue_broken`, `puddle`, `fallen_slab`, `map_paper` (hand), `map_stack`, `map_pile`,
@@ -455,7 +473,7 @@ inside a wall or counter). Then:
 ## 7. Translated versions (dubs)
 
 A dub reuses the finished clip's staging and its music (never regenerate the music). Make `bounce/clips/<name>_es/`
-with `beats_es.json`: `{"source": "<name>", "lang": "es", "signs": {"3 DAYS": "3 DÃAS"}, "beats": [one translated line
+with `beats_es.json`: `{"source": "<name>", "lang": "es", "signs": {"3 DAYS": "3 DÍAS"}, "beats": [one translated line
 per source beat]}`. Put the same narrator's translated voice at `audio/vo_raw.mp3` (or pick a voice that speaks that language in
 settings.json, e.g. edge `es-MX-JorgeNeural`; dubs also need `pip install faster-whisper`), then:
 

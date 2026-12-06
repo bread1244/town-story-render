@@ -54,6 +54,8 @@ def _evidence(b):
         if v == "bug":                                   # cooties stages: 0-1 spots, 2 antennae, 3 wings
             st = float(d.get("to", 1))
             ev.update({"bug:spots"} | ({"bug:antennae"} if st >= 2 else set()) | ({"bug:wings"} if st >= 3 else set()))
+        if v == "nose" and float(d.get("to", 1)) > 0.2:   # growing nose (plan_story nose -> Blender cone)
+            ev.add("nose:grown")
         if v == "draw":
             ev.update({"held:" + d.get("item", "marker"), "held:*"})
         if v == "scoop":
@@ -62,6 +64,9 @@ def _evidence(b):
         st = float(st)
         if st > 0:
             ev.update({"bug:spots"} | ({"bug:antennae"} if st >= 2 else set()) | ({"bug:wings"} if st >= 3 else set()))
+    for _n, n in (b.get("noses") or {}).items():
+        if float(n) > 0.2:
+            ev.add("nose:grown")
     if b.get("flying"):
         ev.add("verb:fly")
     if b.get("signs"):

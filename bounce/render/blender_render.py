@@ -20,7 +20,7 @@ import os
 import sys
 
 import bpy
-from mathutils import Euler, Vector
+from mathutils import Euler, Matrix, Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BOUNCE = os.path.dirname(HERE)
@@ -46,7 +46,6 @@ FR = opt("--frames", None)
 QUALITY = opt("--quality", "auto")
 if QUALITY == "auto":
     QUALITY = "final" if (RES[0] >= 1080 or SAMPLES >= 32) else "preview"
-ENGINE = os.environ.get("RENDER_ENGINE", "eevee").lower()
 FACES = os.path.join(ROOT, "assets", "generated", "faces")
 
 data = json.load(open(bake_path))
@@ -59,14 +58,7 @@ LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
 try:
-    if ENGINE == "cycles":
-        scene.render.engine = "CYCLES"
-        scene.cycles.device = "CPU"
-        scene.cycles.samples = SAMPLES
-        scene.cycles.use_denoising = True
-        scene.cycles.max_bounces = 4
-    else:
-        scene.render.engine = "BLENDER_EEVEE_NEXT"
+    scene.render.engine = "BLENDER_EEVEE_NEXT"
 except TypeError:
     scene.render.engine = "BLENDER_EEVEE"
 scene.render.resolution_x, scene.render.resolution_y = RES
@@ -193,6 +185,42 @@ for aname, rig in rigs.items():
         shell.hide_render = True
         BELLY[aname] = shell
         rig["collection"].objects.link(shell) if shell.name not in rig["collection"].objects else None
+
+# growing nose (baked "nose" = length in studs): a cone on the face, base on the head, tip pointing +y
+NOSES = {}
+for aname, rig in rigs.items():
+    if not any(fr["actors"].get(aname, {}).get("nose", 0.0) > 0.01 for fr in frames):
+        continue
+    head = rig["parts"].get("Head")
+    if head is None:
+        continue
+    bb = [Vector(c) for c in head.bound_box]
+    front = max(c.y for c in bb)
+    lo_z, hi_z = min(c.z for c in bb), max(c.z for c in bb)
+    nz = lo_z + 0.34 * (hi_z - lo_z)                               # mouth level, under the eyes
+    hw = (max(c.x for c in bb) - min(c.x for c in bb)) / 2
+    col = (0.96, 0.80, 0.69)                                        # fallback: classic skin tone
+    avatar = data["actors"].get(aname)
+    if avatar:                                                      # the avatar's own skin colour
+        for base in (("avatars",) if os.environ.get("PAINTED") else ("avatars_classic", "avatars")):
+            try:
+                aj = json.load(open(os.path.join(ROOT, "assets", base, avatar, "avatar.json"), encoding="utf-8"))
+                col = tuple(aj["parts"]["Head"]["color"])
+                break
+            except Exception:
+                continue
+    m = bsets.mat("nose_%s" % aname, col, 0.5)
+    bpy.ops.mesh.primitive_cone_add(vertices=14, radius1=max(0.16, hw * 0.32), radius2=0.05,
+                                    depth=1.0, location=(0, 0, 0))
+    nose = bpy.context.active_object
+    nose.data.materials.append(m)
+    nose.data.transform(Matrix.Translation((0, 0, 0.5)))            # base at the origin, tip at +z
+    nose.parent = head
+    nose.location = (0.0, front + 0.01, nz)
+    nose.rotation_euler = (math.radians(-90), 0, 0)                 # local +z -> face +y
+    nose.scale = (1.0, 1.0, 0.001)
+    nose.hide_render = True
+    NOSES[aname] = nose
 
 # cooties bug kit (baked "bug" 0..3): green spots climb the body (0-1), antennae pop out (2), wings flap (3)
 BUGS = {}
@@ -566,8 +594,11 @@ for i, fr in enumerate(frames):
         r = rig["root"]
         r.location = st["loc"]
         r.rotation_euler = (0, 0, st["yaw"])
+        sc = st.get("scale", 1.0)
+        r.scale = (sc, sc, sc)
         r.keyframe_insert("location", frame=f)
         r.keyframe_insert("rotation_euler", frame=f)
+        r.keyframe_insert("scale", frame=f)
         r.hide_render = not st.get("vis", True)
         r.keyframe_insert("hide_render", frame=f)
         for part, e in st["joints"].items():
@@ -608,6 +639,10 @@ def _apply_frame(scn, *_):
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03
             BELLY[name].scale = (1.0 + 0.22 * g, 1.0 + 1.25 * g, 0.92 - 0.05 * g)   # x wide, y = belly out
+        if name in NOSES:
+            n = st.get("nose", 0.0)
+            NOSES[name].hide_render = (not vis) or n < 0.02
+            NOSES[name].scale = (1.0, 1.0, max(0.001, n))
         fn = st.get("face")
         if name in face_nodes:
             node, orig = face_nodes[name]

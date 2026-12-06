@@ -19,6 +19,8 @@ plan.json
             {"who": "leo", "do": "fall", "at": "w9"}],                          fall: the IMPACT lands at that word
      "shots": [{"at": "w0", "on": "leo", "size": "medium", "height": "chest", "az": 45, "follow": true}],  optional
      "life": [4, 2],            extras: walkers, idle groups (default from the set; [0, 0] = nobody)
+     "scales": {"leo": 2.0},    optional: starts the beat this tall (grow: verb animates it)
+     "noses": {"leo": 1.5},     optional: starts the beat with a nose this long in studs (nose: verb animates it)
      "bus": "w2",               a school bus passes behind (school_front)
      "sfx": [["sparkle", "w5", 0.5]],
      "look": "hall_night"}      optional look override
@@ -28,7 +30,7 @@ plan.json
 "at": "wN" = start of the beat's N-th word (0-based), "wN+0.3" / "wN-0.2" offsets, or seconds from the beat start.
 Verbs: walk run scurry carry (to [x,y], "stop": false keeps walking), fall (face, direction), fall_back,
 drop (height: falls out of the sky, impact at "at"), sink (to/by, slam), pop (out of the floor), slide (dist, after a fall), backwards (dist, dur), get_up,
-help_up (target), jump (dx, dy, height), hop, pose (pose, face), look (turn, nod), nod, shock, wave (side),
+help_up (target), jump (dx, dy, height), hop, grow (to: scale, dur), nose (to: length in studs, dur), pose (pose, face), look (turn, nod), nod, shock, wave (side),
 point (xy), face (face), turn (yaw), alive (until), hide, show, sfx (name, gain), hold (item), sit (on), stand,
 lie, sleep (on: bed), eat (item, until), ride (to, until), give (to, item). See STORY_PIPELINE "Using the set".
 Actors with no actions in a beat stay alive (breathing). Shots: omitted -> automatic coverage (a cut every
@@ -413,6 +415,13 @@ def fly_to(a, t, h, dur=0.5):
     _fly_layer(a)
 
 
+def grow_to(a, t, s, dur=0.4):
+    """Body scale: 1.0 normal, 2.0 twice as tall (grows from the feet, camera framing follows)."""
+    if not hasattr(a, "scale_keys"):
+        a.scale_keys = [(0.0, getattr(a, "scale_start", 1.0), 0.0)]
+    a.scale_keys.append((t, max(0.05, float(s)), dur))
+
+
 GIRTH_AT = 2.6     # sunk this deep (studs) = full belly (girth 1.0)
 BELLY = True       # plan.json "belly": false -> sinking does not grow a belly (e.g. grounded = sinks, not heavy)
 
@@ -421,6 +430,13 @@ def girth_to(a, t, g, dur=0.35):
     if not hasattr(a, "girth_keys"):
         a.girth_keys = [(0.0, min(1.0, getattr(a, "sink_start", 0.0) / GIRTH_AT), 0.0)]
     a.girth_keys.append((t, max(0.0, min(1.0, g)), dur))
+
+
+def nose_to(a, t, length, dur=0.28):
+    """Nose length in studs (0 = no nose): Blender builds a cone on the face and stretches it."""
+    if not hasattr(a, "nose_keys"):
+        a.nose_keys = [(0.0, getattr(a, "nose_start", 0.0), 0.0)]
+    a.nose_keys.append((t, max(0.0, float(length)), dur))
 
 
 def sink_to(a, t, depth, dur=0.35):
@@ -474,10 +490,18 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].bug_start = float(st)
             bug_to(actors[name], 0.0, float(st), 0.0)
+    for name, n in (b.get("noses") or {}).items():      # "noses": {"kid": 3.0} = starts the beat with a nose this long
+        if name in actors:
+            actors[name].nose_start = float(n)
+            nose_to(actors[name], 0.0, float(n), 0.0)
     for name, h in (b.get("flying") or {}).items():     # "flying": {"fogg": 5} = starts the beat in the air
         if name in actors:
             actors[name].fly_start = float(h)
             fly_to(actors[name], 0.0, float(h), 0.0)
+    for name, s in (b.get("scales") or {}).items():      # "scales": {"kid": 2.0} = starts the beat this tall
+        if name in actors:
+            actors[name].scale_start = float(s)
+            grow_to(actors[name], 0.0, float(s), 0.0)
     at = lambda v: _at(b, v, T0)  # noqa: E731
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
@@ -535,6 +559,18 @@ def build_beat(plan, i):
             J.jump(a, t, dx=d.get("dx", 0.0), dy=d.get("dy", 0.0), height=d.get("height"), scene=S)
         elif verb == "hop":
             J.hop(a, t, scene=S)
+        elif verb == "grow":
+            grow_to(a, t, d.get("to", 2.0), d.get("dur", 0.4))
+            S.effect(t, "sfx", name="boing", gain=d.get("gain", 0.5))
+            S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 1.2), size=0.7)
+        elif verb == "nose":                         # {"to": length in studs, "dur"}: Pinocchio-style growing nose
+            before = getattr(a, "nose_keys", [(0.0, 0.0, 0.0)])[-1][1]
+            nose_to(a, t, d.get("to", 1.0), d.get("dur", 0.3))
+            after = max(0.0, float(d.get("to", 1.0)))
+            S.effect(t, "sfx", name=d.get("sfx", "boing" if after > before else "ui_pop"), gain=d.get("gain", 0.55))
+            if after < before:                       # shrinking: sparkle at the tip
+                S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t) + after, 5.6), n=3, area=0.8)
+            reactions.append((t, a))
         elif verb == "pose":
             A.pose(a, t, d["pose"], face=d.get("face"))
             reactions.append((t, a))

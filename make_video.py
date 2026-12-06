@@ -124,19 +124,20 @@ def _hook_action(S, secs=1.0, fps=24):
     crowd surge; measured as the farthest point from where they started, so a fall-and-bounce counts), a moving
     prop travels 2.5+ studs (crash, thrown object, vehicle), or a body visibly changes size (girth 0.3+)."""
     fr = S.bake(fps)["frames"][:int(secs * fps)]
-    people = size = 0.0
+    people = size = nose = 0.0
     for n in fr[0]["actors"]:
         p0, g0 = fr[0]["actors"][n]["loc"], fr[0]["actors"][n].get("girth", 0.0)
         for f in fr:
             people = max(people, math.dist(p0, f["actors"][n]["loc"]))
             size = max(size, abs(f["actors"][n].get("girth", 0.0) - g0))
+            nose = max(nose, f["actors"][n].get("nose", 0.0))
     props = 0.0
     for p in S.props:
         if p.get("path") and len(p["path"]) > 1:
             q0 = _prop_xyz(p["path"], 0.0)
             props = max(props, max(math.dist(q0, _prop_xyz(p["path"], j / fps)) for j in range(len(fr))))
-    ok = people >= 2.5 or props >= 2.5 or size >= 0.3
-    return ok, "people move max %.1f studs, props %.1f, size change %.2f" % (people, props, size)
+    ok = people >= 2.5 or props >= 2.5 or size >= 0.3 or nose >= 2.5
+    return ok, "people move max %.1f studs, props %.1f, size change %.2f, nose %.1f" % (people, props, size, nose)
 
 
 def _prop_name_problems(plan):

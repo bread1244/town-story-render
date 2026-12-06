@@ -3,6 +3,15 @@
  "entries": [
   {
    "words": [
+    "nose",
+    "noses"
+   ],
+   "need": [
+    "nose:grown"
+   ]
+  },
+  {
+   "words": [
     "controller",
     "controllers"
    ],

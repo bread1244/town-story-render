@@ -354,12 +354,24 @@ class Actor:
         yw = w["yaw"]
         c, s_ = math.cos(yw), math.sin(yw)
         lx, ly, lz = w["loc"]
-        wp = [(lx + px * c - py * s_, ly + px * s_ + py * c, lz + pz) for px, py, pz in pts]
+        sc = self.scale_at(t)                      # growth stories: scale about the feet (actor origin)
+        wp = [(lx + px * sc * c - py * sc * s_, ly + px * sc * s_ + py * sc * c, lz + pz * sc)
+              for px, py, pz in pts]
         hx, hy, hz = head
-        hw = (lx + hx * c - hy * s_, ly + hx * s_ + hy * c, lz + hz)
+        hw = (lx + hx * sc * c - hy * sc * s_, ly + hx * sc * s_ + hy * sc * c, lz + hz * sc)
         mn = tuple(min(q[i] for q in wp) for i in range(3))
         mx = tuple(max(q[i] for q in wp) for i in range(3))
-        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 + hair))
+        return dict(min=mn, max=mx, head=hw, top=max(mx[2], hw[2] + 0.6 * sc + hair * sc))
+
+    def scale_at(self, t):
+        """Body scale at t (1.0 = normal). Set by plan_story grow / per-beat "scales"."""
+        s = getattr(self, "scale_start", 1.0)
+        for (t0, val, dur) in sorted(getattr(self, "scale_keys", [])):
+            if t >= t0 + dur:
+                s = val
+            elif t > t0:
+                return s + (val - s) * (t - t0) / dur
+        return s
 
     def event(self, t, name, **data):
         """Record a key moment of a move (e.g. "land", "impact", "contact", "sit", "stop") so cameras and
@@ -654,6 +666,9 @@ class Scene:
                     loc=(x, y, z), yaw=w["yaw"],
                     joints={k: [round(x, 5) for x in v] for k, v in eul.items()},
                     face=a.face_at(t), vis=a.visible_at(t))
+                sc = a.scale_at(t)
+                if abs(sc - 1.0) > 1e-4:
+                    fr["actors"][a.name]["scale"] = round(sc, 4)
                 if getattr(a, "girth_keys", None):                    # belly size 0..1 (plan_story sink/girth)
                     g = 0.0
                     for (t0, val, dur) in sorted(a.girth_keys):
@@ -676,6 +691,17 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                if getattr(a, "nose_keys", None):                     # nose length in studs (plan_story nose)
+                    g = 0.0
+                    for (t0, val, dur) in sorted(a.nose_keys):
+                        if t >= t0 + dur:
+                            g = val
+                        elif t > t0:
+                            g = g + (val - g) * (t - t0) / dur
+                            break
+                        else:
+                            break
+                    fr["actors"][a.name]["nose"] = round(g, 4)
             frames.append(fr)
         _hide_blocking_extras(self, frames)
         extra = {"look": self.look} if self.look else {}

@@ -172,6 +172,18 @@ def homework(k):
     k.box((0.08, 0.9, 0.08), (0.3, -0.1, 0.16), "#facc15", rot=(0, 0, 30), bevel=0.02)  # pencil
 
 
+def salad_bar(k):
+    """Cafeteria salad bar: stainless counter, glass sneeze guard on the front, trays of salad on top."""
+    k.box((3.0, 1.4, 0.28), (0, 0, 0.14), "#94a3b8", bevel=0.04)                    # kick plate
+    k.box((3.0, 1.4, 2.72), (0, 0, 1.64), "#e2e8f0", rough=0.35, bevel=0.05)       # counter body
+    k.box((3.05, 1.45, 0.1), (0, 0, 3.05), "#f1f5f9", rough=0.25, bevel=0.03)      # counter top
+    k.box((3.0, 0.06, 1.35), (0, -0.62, 3.78), "#bfe3f2", rough=0.15, bevel=0.02)  # glass guard (kid side)
+    k.box((3.0, 0.06, 0.08), (0, -0.62, 4.48), "#cbd5e1", rough=0.3, bevel=0.02)   # guard rail
+    for x, col in ((-1.0, "#dcfce7"), (0.0, "#fee2e2"), (1.0, "#fef9c3")):
+        k.box((0.86, 1.0, 0.16), (x, 0.05, 3.18), "#cbd5e1", bevel=0.03)            # tray
+        k.box((0.72, 0.86, 0.16), (x, 0.05, 3.3), col, bevel=0.06)                  # salad
+
+
 def homework_desk(k):
     for i, (dx, dy, r) in enumerate(((0, 0, 0), (0.25, 0.1, 12), (-0.3, -0.05, -9))):
         k.box((1.2, 1.55, 0.02), (dx, dy, 0.012 + i * 0.022), "#f8fafc", rot=(0, 0, r), bevel=0.0)
@@ -341,6 +353,16 @@ def marker(k):
     k.cyl(0.26, 0.7, (0, 0, 2.15), "#16a34a", sides=16, bevel=0.05)                     # cap
     k.cyl(0.25, 0.3, (0, 0, 0.6), "#16a34a", sides=16, bevel=0.03)                      # colour band
     k.cyl(0.11, 0.24, (0, 0, 2.62), "#16a34a", r2=0.04, sides=12, bevel=0.0)            # nib
+
+
+def ruler(k):
+    # flat measuring ruler along +y (front), tick marks on the top face
+    k.box((0.36, 3.0, 0.07), (0, 1.5, 0.035), "#fbbf24", rough=0.5, bevel=0.015)
+    for i in range(1, 12):
+        y = i * 0.25
+        k.box((0.36, 0.02, 0.004), (0, y, 0.074), "#111827", bevel=0.0)
+    for i in range(0, 12, 2):
+        k.box((0.02, 0.16, 0.005), (0.15, i * 0.25 + 0.12, 0.075), "#b45309", bevel=0.0)   # edge numbers strip
 
 
 def pool_noodle(k):
@@ -611,7 +633,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon ruler salad_bar").split()}
 
 
 def build(name, parent=None):
