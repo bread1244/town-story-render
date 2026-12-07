@@ -474,11 +474,21 @@ def face_image(fname):
 def build_compositor(lk):
     """Exposure -> bloom (glare) -> to sRGB -> saturation, contrast, lift -> back to linear.
     Grading in display space matches Roblox ColorCorrection (contrast pivots on mid grey)."""
-    ng = bpy.data.node_groups.new("bounce_comp", "CompositorNodeTree")
-    try:
-        ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
-    except Exception:
-        pass
+    # Blender 4.5+ keeps the compositor in a node group (scene.compositing_node_group); 4.4 and older
+    # use the legacy scene.node_tree via scene.use_nodes. Compositor nodes can only be added to a tree
+    # that already IS the scene's compositing tree (Blender >= 4.4 enforces this), so attach it first.
+    group_mode = hasattr(scene, "compositing_node_group")
+    if group_mode:
+        ng = bpy.data.node_groups.new("bounce_comp", "CompositorNodeTree")
+        try:
+            ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+        except Exception:
+            pass
+        scene.compositing_node_group = ng
+    else:
+        scene.use_nodes = True
+        ng = scene.node_tree
+        ng.nodes.clear()
     N, L = ng.nodes, ng.links.new
     rl = N.new("CompositorNodeRLayers")
     cur = rl.outputs["Image"]
@@ -489,11 +499,14 @@ def build_compositor(lk):
         cur = ex.outputs["Image"]
     if lk.get("bloom"):
         g = N.new("CompositorNodeGlare")
-        g.inputs["Type"].default_value = "Bloom"
+        try:
+            g.inputs["Type"].default_value = "Bloom"              # Blender 4.5+
+        except Exception:
+            g.glare_type = "BLOOM"                               # Blender 4.4
         try:
             g.inputs["Quality"].default_value = "High" if final else "Medium"
         except Exception:
-            pass
+            g.quality = "HIGH" if final else "MEDIUM"            # Blender 4.4
         g.inputs["Threshold"].default_value = lk.get("bloom_threshold", 0.9)
         g.inputs["Smoothness"].default_value = 0.25
         g.inputs["Strength"].default_value = lk["bloom"]
@@ -516,29 +529,49 @@ def build_compositor(lk):
         cur = bc.outputs["Image"]
     lift = lk.get("lift") or (0, 0, 0)
     if any(abs(v) > 1e-4 for v in lift):
-        mx = N.new("ShaderNodeMix")
-        mx.data_type = "RGBA"
-        mx.blend_type = "ADD"
-        mx.inputs[0].default_value = 1.0
-        L(cur, mx.inputs[6])
-        mx.inputs[7].default_value = (lift[0], lift[1], lift[2], 1.0)
-        cur = mx.outputs[2]
+        if group_mode:
+            mx = N.new("ShaderNodeMix")
+            mx.data_type = "RGBA"
+            mx.blend_type = "ADD"
+            mx.inputs[0].default_value = 1.0
+            L(cur, mx.inputs[6])
+            mx.inputs[7].default_value = (lift[0], lift[1], lift[2], 1.0)
+            cur = mx.outputs[2]
+        else:
+            mx = N.new("CompositorNodeMixRGB")
+            mx.blend_type = "ADD"
+            mx.inputs[0].default_value = 1.0
+            L(cur, mx.inputs[1])
+            mx.inputs[2].default_value = (lift[0], lift[1], lift[2], 1.0)
+            cur = mx.outputs[0]
     back = N.new("CompositorNodeConvertColorSpace")
     back.from_color_space, back.to_color_space = "sRGB", "Linear Rec.709"
     L(cur, back.inputs["Image"])
-    out = N.new("NodeGroupOutput")
-    L(back.outputs["Image"], out.inputs[0])
-    scene.compositing_node_group = ng
+    if group_mode:
+        out = N.new("NodeGroupOutput")
+        L(back.outputs["Image"], out.inputs[0])
+    else:
+        out = N.new("CompositorNodeComposite")
+        L(back.outputs["Image"], out.inputs["Image"])
+    try:
+        scene.render.compositor_device = "CPU"     # headless Linux runner has no EGL/GPU
+    except Exception:
+        pass
     try:
         scene.render.use_compositing = True
     except Exception:
         pass
 
 
-try:
-    build_compositor(LOOK)
-except Exception as _e:
-    print("compositor skipped (Blender 4.4 compatibility):", _e)
+if os.environ.get("BOUNCE_COMPOSITOR", "1").lower() not in ("0", "false", "off", "no"):
+    try:
+        build_compositor(LOOK)
+    except Exception as _e:
+        print("compositor skipped (Blender compatibility):", _e)
+        try:
+            scene.render.use_compositing = False
+        except Exception:
+            pass
 
 
 # ------------------------------------------------------------------ DOF

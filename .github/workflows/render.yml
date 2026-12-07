@@ -145,7 +145,7 @@ jobs:
       - name: Install FFmpeg and Python packages
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libglu1-mesa
           python3 -m pip install --upgrade pip -q
           python3 -m pip install -q -r requirements.txt -r cloud/requirements.txt
 
@@ -194,10 +194,12 @@ jobs:
           retention-days: 1
 
   assemble:
-    needs: [pick]
+    needs: [pick, plan, render]
     if: |
+      always() &&
+      needs.pick.result == 'success' &&
       needs.pick.outputs.clip != '' &&
-      needs.pick.outputs.has_video == 'true'
+      (needs.pick.outputs.has_video == 'true' || needs.render.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
