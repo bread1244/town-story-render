@@ -1,0 +1,1987 @@
+{
+  "cast": {
+    "leo": "red",
+    "rosa": "rosa",
+    "jax": "jax",
+    "ben": "ben",
+    "teacher": "teacher",
+    "principal": "principal",
+    "lunchlady": "lunchlady",
+    "mom": "mom"
+  },
+  "beats": [
+    {
+      "text": "In this town, every time you say sorry, you shrink one inch.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          -5.2,
+          -1.2,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            3.6,
+            -1.4
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.9,
+          "dur": 0.22,
+          "at": "w7"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "pain",
+          "at": "w8"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w9"
+        }
+      ],
+      "scales": {
+        "rosa": 1.0
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "And my best friend Rosa says it about forty times a day.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          5.2,
+          -1.2,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.87,
+          "dur": 0.22,
+          "at": "w4"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w9"
+        }
+      ],
+      "scales": {
+        "rosa": 0.9
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I'm Leo. She moved here last spring, and she apologizes for everything. For bumping. For breathing. For existing.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          -4.8,
+          0.5,
+          30
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.84,
+          "dur": 0.2,
+          "at": "w12"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.81,
+          "dur": 0.2,
+          "at": "w17"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.78,
+          "dur": 0.2,
+          "at": "w20"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w20"
+        }
+      ],
+      "scales": {
+        "rosa": 0.87
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The town doesn't care if you mean it. It counts the word. One sorry, one inch, gone.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.76,
+          "dur": 0.22,
+          "at": "w15"
+        }
+      ],
+      "scales": {
+        "rosa": 0.78
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Unless somebody apologizes to you. A real one. Then the inch comes back.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "ben": [
+          2.8,
+          2.2,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "pain",
+          "at": "w3"
+        },
+        {
+          "who": "ben",
+          "do": "nod",
+          "at": "w10"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.79,
+          "dur": 0.3,
+          "at": "w12"
+        }
+      ],
+      "scales": {
+        "rosa": 0.76
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "By lunch she was four foot one. Her tray came up to her chin.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "leo": [
+          -4.0,
+          0.5,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "hold",
+          "item": "tray",
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w10"
+        }
+      ],
+      "scales": {
+        "rosa": 0.76
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"Sorry, sorry, sorry.\" Three inches at once, because the lunch lady yelled at her.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "lunchlady": [
+          -4.8,
+          0.4,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "lunchlady",
+          "do": "point",
+          "xy": [
+            0.0,
+            1.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.71,
+          "dur": 0.18,
+          "at": "w2"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.68,
+          "dur": 0.18,
+          "at": "w3"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.65,
+          "dur": 0.18,
+          "at": "w4"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "pain",
+          "at": "w5"
+        }
+      ],
+      "scales": {
+        "rosa": 0.76
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The tray was bigger than her head. She ate sitting on the floor.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "sit",
+          "on": "floor",
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "eat",
+          "item": "cookie",
+          "until": "w10",
+          "at": "w8"
+        }
+      ],
+      "scales": {
+        "rosa": 0.65
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 1.1,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Then the teacher blamed her for a mess she didn't make. She said sorry.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "teacher": [
+          -3.6,
+          2.2,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "point",
+          "xy": [
+            0.0,
+            1.0
+          ],
+          "at": "w5"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.62,
+          "dur": 0.22,
+          "at": "w14"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w15"
+        }
+      ],
+      "scales": {
+        "rosa": 0.65
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She was knee high by the last bell. Kids stepped over her like a chair.",
+      "set": "school_hall",
+      "life": [
+        4,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.42,
+          "dur": 0.35,
+          "at": "w3"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w6"
+        }
+      ],
+      "scales": {
+        "rosa": 0.62
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "At home, the driveway looked like a highway. Her mom's shoes were boats.",
+      "set": "driveway",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "mom": [
+          -3.0,
+          1.8,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "look",
+          "turn": 22,
+          "at": "w9"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.9,
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.9,
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She stopped talking in class, just in case.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 0.9,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "So I made her a rule. Don't say the word. Say excuse me. Say my bad. Say anything else.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "rosa": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            3.2,
+            1.4
+          ],
+          "at": "w4"
+        },
+        {
+          "who": "rosa",
+          "do": "nod",
+          "at": "w8"
+        },
+        {
+          "who": "rosa",
+          "do": "nod",
+          "at": "w12"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": 1.05,
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": 1.05,
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Next day, Jax knocked her books out of her arms.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          -2.8,
+          -0.8,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            2.6,
+            -0.8
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.9,
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She bit her lip. \"Excuse me.\" Nothing happened.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          1.8,
+          2.4,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "worried",
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "look",
+          "turn": 12,
+          "at": "w5"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "neutral",
+          "at": "w6"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 0.9,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She stayed exactly the same size. She stared at her fingers like a magic trick.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "rosa",
+          "do": "look",
+          "nod": 8,
+          "at": "w11"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 0.9,
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": 0.9,
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Then the principal called her into his office.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "principal": [
+          -3.2,
+          0.3,
+          20
+        ],
+        "rosa": [
+          0.6,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "point",
+          "xy": [
+            0.6,
+            1.0
+          ],
+          "at": "w4"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.9,
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She panicked, and said the word. \"I'm sorry.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0.6,
+          1.0,
+          0
+        ],
+        "principal": [
+          -2.4,
+          -0.8,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "terror",
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.3,
+          "dur": 0.25,
+          "at": "w8"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w9"
+        }
+      ],
+      "scales": {
+        "rosa": 0.42
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 0.9,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She shrank to the size of a pencil case, right there on the floor.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0.6,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.18,
+          "dur": 0.3,
+          "at": "w2"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w8"
+        }
+      ],
+      "scales": {
+        "rosa": 0.3
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.55,
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I put her in my pocket and walked her to class. So light I kept forgetting she was there.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "rosa": [
+          0.5,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "hide",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -2.0,
+            0.8
+          ],
+          "at": "w7"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": "w10"
+        }
+      ],
+      "scales": {
+        "rosa": 0.18
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": 2.6,
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "height": 2.6,
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "That night I figured out the rule. It isn't punishment. It's a receipt.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "grin",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The town takes an inch for every sorry you don't owe.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "So I found Jax. He's the one who tripped her. The food, the mess, all of it. He said it was funny.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          -1.0,
+          1.0,
+          10
+        ],
+        "jax": [
+          2.6,
+          2.0,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            2.6,
+            2.0
+          ],
+          "at": "w6"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w17"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I told him, she's in my pocket because of you. Say it.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          -0.8,
+          1.0,
+          10
+        ],
+        "jax": [
+          2.2,
+          2.0,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            2.2,
+            2.0
+          ],
+          "at": "w8"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He said, \"Sorry.\" She grew an inch. He looked sick.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          1.6,
+          1.6,
+          180
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "pain",
+          "at": "w2"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.22,
+          "dur": 0.35,
+          "at": "w5"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w10"
+        }
+      ],
+      "scales": {
+        "rosa": 0.18
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.55,
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He said it again, and this time he meant it. \"I'm sorry I tripped you.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          1.6,
+          1.6,
+          180
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "nod",
+          "at": "w12"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "shock",
+          "at": "w14"
+        }
+      ],
+      "scales": {
+        "rosa": 0.22
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": 0.55,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She grew back to five foot two, right in front of him.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          2.4,
+          1.8,
+          180
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.82,
+          "dur": 0.6,
+          "at": "w3"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "happy",
+          "at": "w8"
+        }
+      ],
+      "scales": {
+        "rosa": 0.22
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 0.55,
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Then the teacher apologized for blaming her. Another inch.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "teacher": [
+          -3.4,
+          0.4,
+          20
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "nod",
+          "at": "w3"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.88,
+          "dur": 0.3,
+          "at": "w8"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "happy",
+          "at": "w9"
+        }
+      ],
+      "scales": {
+        "rosa": 0.82
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The principal apologized for the office. Another.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "principal": [
+          -3.4,
+          0.3,
+          20
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "nod",
+          "at": "w3"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.95,
+          "dur": 0.3,
+          "at": "w6"
+        }
+      ],
+      "scales": {
+        "rosa": 0.88
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "By dinner she was taller than the principal. By sunset she was taller than the door.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "principal": [
+          -4.9,
+          -0.9,
+          20
+        ],
+        "rosa": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 1.2,
+          "dur": 0.5,
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 1.45,
+          "dur": 0.5,
+          "at": "w13"
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "shock",
+          "at": "w16"
+        }
+      ],
+      "scales": {
+        "rosa": 0.95
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 3.0,
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 3.0,
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Turns out a whole town owes Rosa an apology. They lined up.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0.6,
+          1.4,
+          0
+        ],
+        "teacher": [
+          -4.4,
+          -2.6,
+          20
+        ],
+        "principal": [
+          -6.6,
+          1.4,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        }
+      ],
+      "scales": {
+        "rosa": 1.45
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 3.4,
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She grew eight feet tall. Her head went through the ceiling. Kids climbed her like a tree.",
+      "set": "school_hall",
+      "life": [
+        4,
+        0
+      ],
+      "place": {
+        "rosa": [
+          0,
+          1.0,
+          0
+        ],
+        "leo": [
+          -6.0,
+          -0.6,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 1.75,
+          "dur": 0.6,
+          "at": "w4"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "happy",
+          "at": "w12"
+        }
+      ],
+      "scales": {
+        "rosa": 1.45
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 4.0,
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 4.0,
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She leaned down to look at me. \"Sorry,\" she said, for stepping on my shoe.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          -1.2,
+          2.0,
+          180
+        ],
+        "leo": [
+          1.6,
+          3.4,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "look",
+          "nod": 20,
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w6"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w8"
+        }
+      ],
+      "scales": {
+        "rosa": 1.75,
+        "leo": 1.0
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": 4.2,
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 4.2,
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She shrank six inches. Then a foot. Then she was my size again.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          -0.9,
+          2.0,
+          180
+        ],
+        "leo": [
+          1.4,
+          3.4,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 1.45,
+          "dur": 0.25,
+          "at": "w2"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 1.0,
+          "dur": 0.3,
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "worried",
+          "at": "w10"
+        }
+      ],
+      "scales": {
+        "rosa": 1.45,
+        "leo": 1.0
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 3.2,
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "wide",
+          "height": 3.2,
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She kept saying it. \"Sorry, sorry, sorry.\" She got smaller and smaller.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          -0.7,
+          2.0,
+          180
+        ],
+        "leo": [
+          1.4,
+          3.4,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.55,
+          "dur": 0.22,
+          "at": "w5"
+        },
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.3,
+          "dur": 0.22,
+          "at": "w9"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "sad",
+          "at": "w11"
+        }
+      ],
+      "scales": {
+        "rosa": 1.0,
+        "leo": 1.0
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 2.0,
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "rosa",
+          "size": "medium",
+          "height": 2.0,
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I sat down next to her. \"Stop saying sorry!\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          1.2,
+          2.0,
+          180
+        ],
+        "rosa": [
+          -1.2,
+          3.2,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "sit",
+          "on": "floor",
+          "at": "w1"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "scream",
+          "at": "w6"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "shock",
+          "at": "w7"
+        }
+      ],
+      "scales": {
+        "rosa": 0.3,
+        "leo": 1.0
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": 1.5,
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She laughed. \"Sorry.\" Now she fits in my pocket.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "rosa": [
+          -0.4,
+          2.0,
+          180
+        ],
+        "leo": [
+          0.8,
+          3.2,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "rosa",
+          "do": "grow",
+          "to": 0.15,
+          "dur": 0.25,
+          "at": "w3"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        }
+      ],
+      "scales": {
+        "rosa": 0.3,
+        "leo": 1.0
+      },
+      "flying": {
+        "rosa": 2.2
+      },
+      "shots": [
+        {
+          "on": "rosa",
+          "size": "close",
+          "height": 2.1,
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Best friends in town.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          -1.0,
+          2.0,
+          180
+        ],
+        "rosa": [
+          0.4,
+          3.0,
+          180
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w0"
+        },
+        {
+          "who": "rosa",
+          "do": "face",
+          "face": "happy",
+          "at": "w1"
+        }
+      ],
+      "scales": {
+        "rosa": 0.15,
+        "leo": 1.0
+      },
+      "flying": {
+        "rosa": 4.9
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": 3.6,
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    }
+  ]
+}
