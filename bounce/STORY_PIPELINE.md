@@ -103,9 +103,16 @@ have all five rungs:
 ## 0d2. Build the asset the premise needs (user rule 2026-12-06)
 
 If a story's premise needs a thing the engine cannot show, **build the thing** in the same pass as the script. Do not
-write around it and do not ship the premise without it. Examples: a growing nose (added 2026-12-06: baked `nose`
-channel -> `nose` verb -> `noses` start map -> a cone parented to the head in blender_render), a ruler, a salad bar
-(`proplib.salad_bar`). Rules:
+write around it and do not ship the premise without it. Examples: a growing nose (added 2026-12-06 for the Pinocchio
+clip: baked `nose` channel -> `nose` verb -> `noses` start map -> a cone parented to the head in blender_render), a
+ruler, a salad bar (`proplib.salad_bar`). Rules:
+- **Props are story-only, never decoration (user rule 2026-12-07).** An asset exists because one specific premise
+  needs it: the nose exists because in that town a lie grows a nose. Do **not** put the nose (or any other
+  character attachment) on actors in later videos that don't need it, and do not reuse a gimmick prop as a
+  "signature look". Ugly-on-purpose gimmicks (the cone nose) only appear when the line is about them.
+- The default state of every actor attachment is **absent** (`nose_start` 0.0; the mesh is only built if some frame
+  has the channel > 0.01, and it stays `hide_render` while the value is < 0.02). Keep new attachments working the
+  same way: off unless the beat turns them on.
 - A new attachment gets a baked channel, a plan verb, a start map, a renderer mesh, a picture-check word, and a
   `_hook_action`/shot-case entry if it can top a gag visibly.
 - A new hand prop goes in `propinfo.PROPS` (size + hand), `proplib.BUILDERS`, and the build function.
