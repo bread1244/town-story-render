@@ -1,8 +1,13 @@
-{
-  "order": [
-    "town_tall",
-    "town_test",
-    "town_nose",
-    "town_sorry"
-  ]
+﻿{
+    "order":  [
+                  "town_tall",
+                  "town_test",
+                  "town_nose",
+                  "town_sorry",
+                  "town_quiet",
+                  "town_wet",
+                  "town_heavy",
+                  "town_mirror",
+                  "town_slow"
+              ]
 }

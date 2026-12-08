@@ -1,0 +1,1806 @@
+{
+  "cast": {
+    "jax": "jax",
+    "maya": "rosa",
+    "principal": "principal"
+  },
+  "beats": [
+    {
+      "text": "In this town, every lie you tell makes a small cloud rain on your head.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          -4.0,
+          -2.0,
+          0
+        ],
+        "maya": [
+          6.0,
+          -1.0,
+          0
+        ]
+      },
+      "_style": "wide",
+      "_side": 1,
+      "_subj": "jax",
+      "_height": null,
+      "do": [
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            -4.0,
+            2.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": "w0",
+          "world_az": true,
+          "follow": true
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": "w0+2.0",
+          "world_az": true,
+          "follow": true
+        }
+      ]
+    },
+    {
+      "text": "Not the whole town. Just you. A personal cloud.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "A fib summons a drizzle. A whopper brings a downpour.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The cloud follows you until you tell the truth, then it evaporates in a puff of steam.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "My best friend Jax never learned the rule.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He lied about homework.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "homework": "incidental reference, no homework prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He lied about breaking the neighbor's window.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He lied about eating the last slice of pizza.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w6"
+        }
+      ],
+      "not_shown": {
+        "pizza": "incidental reference, no pizza prop",
+        "eating": "incidental reference, no eating staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "By third grade he walked around under a permanent thundercloud.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "walked": "incidental reference, no travel staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "His backpack was always soggy. His shoes squished.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "His hair hung in wet curls no matter the season.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I'm Maya. I stay dry by telling the truth.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Even when it hurts. Even when I get in trouble.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The first time I lied in this town—I said I hadn't eaten the cookies when I had—a tiny cloud appeared over my left shoulder and spat one cold drop on my neck.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "shock",
+          "at": "w12"
+        }
+      ],
+      "not_shown": {
+        "cookies": "incidental reference, no cookie prop"
+      },
+      "shots": [
+        {
+          "on": "maya",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "maya",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        },
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": 36,
+          "at": 4.9
+        }
+      ]
+    },
+    {
+      "text": "I never lied again.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "By Monday, Jax's cloud was a full storm.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Lightning flickered above his head during recess.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "terror",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "recess": "incidental reference, no playground set"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Thunder rumbled when he sat down at lunch.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "terror",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "sat": "incidental reference, no sitting staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Kids stood three feet away to avoid the spray.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ],
+        "maya": [
+          -7.0,
+          0.5,
+          30
+        ]
+      },
+      "_style": "wide",
+      "_side": -1,
+      "_subj": "jax",
+      "_height": null,
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": "w0",
+          "world_az": true
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": "w0+2.0",
+          "world_az": true
+        }
+      ]
+    },
+    {
+      "text": "He carried a bright yellow umbrella everywhere, even indoors, but the rain came straight down and soaked him anyway.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w8"
+        }
+      ],
+      "not_shown": {
+        "carried": "incidental reference, no umbrella prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The final straw came at the school fair.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Jax told Mr. Henderson, the principal, that he hadn't knocked over the cake display.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ],
+        "principal": [
+          -3.4,
+          -1.0,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": "w8"
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "neutral",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "He had. He'd run past it, knocked it flat, and kept running.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "_style": "close",
+      "_side": -1,
+      "_subj": "jax",
+      "_height": null,
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        },
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            2.0,
+            0.5
+          ],
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": "w0",
+          "world_az": true
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": "w0+2.0",
+          "world_az": true
+        }
+      ]
+    },
+    {
+      "text": "The moment the words left his mouth, his cloud turned black. Not gray. Black. A real cloudburst.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "terror",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Rain hammered down on him in sheets. The fairground emptied.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "terror",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Parents pulled their kids away. Jax stood alone under his useless umbrella, soaked to the bone, shivering.",
+      "set": "park",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "sad",
+          "at": "w10"
+        }
+      ],
+      "not_shown": {
+        "umbrella": "incidental reference, no umbrella prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "That night I went to his house.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "His mom answered the door in a raincoat. \"Jax won't come out,\" she said.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "maya",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I went upstairs. Jax sat on his bed under a black cloud the size of a car, rain pouring onto his head, his pillow soaked, his textbooks ruined.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "sad",
+          "at": "w12"
+        }
+      ],
+      "not_shown": {
+        "sat": "incidental reference, no sitting staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        },
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -36,
+          "at": 4.9
+        }
+      ]
+    },
+    {
+      "text": "\"Jax,\" I said. \"You have to tell the truth.\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "point",
+          "xy": [
+            3.2,
+            1.4
+          ],
+          "at": "w4"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "\"I can't,\" he said, water dripping off his chin. \"Mr. Henderson will be mad. My mom will be mad. Everyone will be mad.\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "sad",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"The cloud won't leave until you do,\" I said.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ],
+        "jax": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "point",
+          "xy": [
+            3.2,
+            1.4
+          ],
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He looked at me, eyes red from crying. \"What if I tell you first? Just you?\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          3.2,
+          1.4,
+          -20
+        ],
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        },
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w8"
+        }
+      ],
+      "not_shown": {
+        "crying": "incidental reference, no tear prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"Try it,\" I said.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Jax took a breath. \"I knocked over the cake display,\" he said. \"I ran past it and knocked it flat and I didn't stop to help clean up.\"",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "_style": "close",
+      "_side": 1,
+      "_subj": "jax",
+      "_height": null,
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "pain",
+          "at": "w14"
+        },
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            4.0,
+            1.4
+          ],
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": "w0",
+          "world_az": true
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 0,
+          "at": "w0+2.0",
+          "world_az": true
+        }
+      ]
+    },
+    {
+      "text": "A small white puff appeared over his head. Then steam rose from his cloud. It shrank. The black turned gray, then white, then nothing. The rain stopped.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        },
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": -36,
+          "at": 4.9
+        }
+      ]
+    },
+    {
+      "text": "Jax touched his hair. Dry. He touched his shirt. Dry. He looked at me, amazed.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"It's gone,\" he whispered.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The next morning Jax walked to school without his umbrella.",
+      "set": "school_front",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "walked": "incidental reference, no travel staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The sky was clear. He told Mr. Henderson the truth about the cakes.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ],
+        "principal": [
+          -3.4,
+          -1.0,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "neutral",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "He told his mom the truth about the window. He told the truth about the pizza.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w8"
+        }
+      ],
+      "not_shown": {
+        "pizza": "incidental reference, no pizza prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Each time, no cloud appeared. He stayed dry.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "At lunch he sat with me at our usual table. The sun was out. No thunder, no lightning, no spray. He smiled.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ],
+        "maya": [
+          -4.0,
+          0.5,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w8"
+        },
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "happy",
+          "at": "w12"
+        }
+      ],
+      "not_shown": {
+        "sat": "incidental reference, no sitting staged"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"Best dry day in town,\" he said.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "jax",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I smiled back. \"Best honest friend in town,\" I said.",
+      "set": "cafeteria",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "maya": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "maya",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "maya",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "And for the first time in years, Jax didn't need an umbrella.",
+      "set": "school_front",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "jax": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "umbrella": "incidental reference, no umbrella prop"
+      },
+      "shots": [
+        {
+          "on": "jax",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1635 @@
+{
+  "cast": {
+    "tess": "rosa",
+    "ben": "red"
+  },
+  "beats": [
+    {
+      "text": "In this town, your reflection does what you actually did, not what you say you did.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ],
+        "ben": [
+          -4.8,
+          0.5,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "jump",
+          "dx": 3.0,
+          "dy": 0,
+          "at": "w0"
+        },
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Not a trick of the light. A real rule.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "If you say you brushed your teeth but didn't, your reflection holds up a dry toothbrush.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w10"
+        }
+      ],
+      "not_shown": {
+        "toothbrush": "incidental reference, no toothbrush prop",
+        "brushed": "incidental reference, no brushing staged"
+      },
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "If you say you finished your homework but copied it, your reflection shows blank pages.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w10"
+        }
+      ],
+      "not_shown": {
+        "homework": "incidental reference, no homework prop"
+      },
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "If you say you were kind but were mean, your reflection frowns while you smile.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "My cousin Tess never learned the rule.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She boasted about everything.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She said she won the race when she came in last.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w8"
+        }
+      ],
+      "not_shown": {
+        "race": "incidental reference, no race staged"
+      },
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She said she read the whole book when she only read the first chapter.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She said she fed the dog when her little brother did it.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w10"
+        }
+      ],
+      "not_shown": {
+        "dog": "incidental reference, no dog prop"
+      },
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Every time she lied, her reflection showed the truth—and everyone who looked at the mirror saw it too.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w14"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I'm Ben. I don't boast.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "If I didn't do something, I say so. My reflection always matches me.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "neutral",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "ben",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The first time I exaggerated in this town—I told Mom I'd cleaned my room when I'd just shoved everything under the bed—my reflection in the hallway mirror showed a messy room while I stood there smiling.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": "w16"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "ben",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        },
+        {
+          "on": "ben",
+          "size": "medium",
+          "height": "chest",
+          "az": 36,
+          "at": 4.9
+        }
+      ]
+    },
+    {
+      "text": "I never exaggerated again.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "neutral",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "By sixth grade, Tess couldn't pass a mirror without embarrassment.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She walked past the bathroom mirror and her reflection slumped while she stood straight.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "worried",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She passed the school's front-door mirror and her reflection held up a failing test while she pretended to smile.",
+      "set": "school_front",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "worried",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Kids started pointing. They'd catch her reflection doing something she'd lied about and call her out.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The final straw came at the talent show.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Tess told everyone she could juggle flaming torches. She'd never juggled anything.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She'd never been near fire. But she told the drama teacher, she told the principal, she told the whole fifth grade.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "smug",
+          "at": "w16"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "On the night of the show, Tess walked onto the stage with three torches.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "A full-length mirror stood backstage, and everyone could see it from their seats.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Tess lit the first torch. Her reflection in the mirror stood still, holding nothing.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Tess tossed the first torch into the air. Her reflection didn't move.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Tess caught it. Her reflection's hands stayed empty.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The audience murmured. Someone pointed at the mirror. \"Her reflection isn't juggling!\" they said.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Tess tried to keep going. She tossed two torches. Her reflection stood frozen.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She dropped one. It rolled across the stage. Her reflection still held nothing.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Tess froze. She looked at the mirror. She looked at the audience. She looked at me, sitting in the front row.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ],
+        "ben": [
+          -4.0,
+          0.5,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "terror",
+          "at": "w12"
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "neutral",
+          "at": "w16"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"Tess,\" I called from my seat. \"Tell the truth.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ],
+        "tess": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "point",
+          "xy": [
+            3.2,
+            1.4
+          ],
+          "at": "w4"
+        },
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She shook her head.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "\"Your reflection is showing everyone,\" I said. \"Just tell us.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ],
+        "tess": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "point",
+          "xy": [
+            3.2,
+            1.4
+          ],
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Tess took a breath. \"I can't juggle,\" she said, loud enough for the whole auditorium. \"I never could. I lied.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          3.2,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "pain",
+          "at": "w18"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The mirror flashed. Her reflection picked up a torch and juggled it perfectly—because now the truth matched the story.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "shock",
+          "at": "w14"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The reflection's actions caught up to her words.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The audience went quiet. Then someone clapped. Then someone else. Soon the whole room was applauding—not for juggling, but for telling the truth.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "happy",
+          "at": "w14"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Tess stepped off the stage. She walked past the bathroom mirror on her way out.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Her reflection stood straight, arms at its sides, doing exactly what she did. No discrepancy. No embarrassment.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "happy",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She turned to me and smiled. \"Best honest reflection in town,\" she said.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          3.2,
+          1.4,
+          -20
+        ],
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "tess",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I smiled back. \"Best truth-teller in town,\" I said.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "ben": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "ben",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "And Tess never boasted about anything again.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "tess": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "tess",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "tess",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    }
+  ]
+}

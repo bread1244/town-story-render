@@ -1,0 +1,1747 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "rosa",
+    "mom": "mom",
+    "teacher": "teacher"
+  },
+  "beats": [
+    {
+      "text": "In this town, every loud sound paints a color on your skin.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ],
+        "leo": [
+          -8.0,
+          -2.0,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "jump",
+          "dx": 3.0,
+          "dy": 0,
+          "at": "w0"
+        },
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            4.0,
+            -2.0
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w8"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 0,
+          "at": "w0",
+          "world_az": true
+        }
+      ]
+    },
+    {
+      "text": "Not a metaphor. Actual paint. A shout turns your forearm crimson.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "A scream dyes your hair cobalt. A slammed door leaves a handprint of ochre on your thigh.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "The colors fade after an hour of silence, but nobody in this town stays silent for an hour.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ],
+        "leo": [
+          5.2,
+          0.5,
+          -30
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "My sister Mia never learned the rule. She talks through movies.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She sings in the shower at full volume. She laughs like a foghorn at her own jokes.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "By the time she was eight, she was a permanent watercolor.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her knees were lemon yellow from running indoors.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "run",
+          "to": [
+            0.0,
+            2.5
+          ],
+          "at": "w0"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her elbows were tangerine from arguing with Mom.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ],
+        "mom": [
+          -5.0,
+          2.2,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "point",
+          "xy": [
+            0.0,
+            1.0
+          ],
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her collarbone was magenta from singing along to the radio.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I'm Leo. I'm quiet by necessity.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "neutral",
+          "at": "w0"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The first time I shouted in this town, a red stripe ran from my shoulder to my wrist and stayed for three days.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w8"
+        }
+      ],
+      "not_shown": {
+        "ran": "describes a paint stripe, not a person running"
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Kids asked if I was bleeding. I learned to whisper.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I learned to close doors with my foot. I learned to cough into a pillow.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "neutral",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "By lunch on Tuesday, Mia was a walking sunset.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w0"
+        }
+      ],
+      "not_shown": {
+        "lunch": "incidental reference, no meal staged",
+        "walking": "incidental, no travel staged"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her cheeks were strawberry from talking too loud in class.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her forehead was lavender from humming during silent reading.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "Her shoes were charcoal from stomping up the stairs.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w2"
+        }
+      ],
+      "not_shown": {
+        "stairs": "incidental reference, no stairs prop"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "The other kids pointed and called her Rainbow Girl. She didn't mind.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ],
+        "leo": [
+          -5.0,
+          0.5,
+          30
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            0.0,
+            1.0
+          ],
+          "at": "w6"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She thought the colors made her special.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "I tried to help. On Wednesday I said, \"Mia, just be quiet for one hour. One hour, no loud sounds, and I'll show you something.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            4.0,
+            1.4
+          ],
+          "at": "w8"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        },
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": 36,
+          "at": 4.9
+        }
+      ]
+    },
+    {
+      "text": "She said, \"I can't. I have too much to say.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ],
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "grin",
+          "at": "w4"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She sneezed—ACHOO—and a blue bloom burst across her forehead.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She covered her mouth with both hands. Too late. The blue bloomed into a full sky.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "not_shown": {
+        "hands": "incidental gesture, no hand prop"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "By afternoon she hid in the library, the one place where loud sounds were banned.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She sat behind a fiction shelf, trying to breathe quietly.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "sit",
+          "on": "floor",
+          "at": "w0"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "But the librarian, Mrs. Callahan, appeared and said, \"Mia, you know the rules. No singing in the stacks.\"",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ],
+        "teacher": [
+          -5.0,
+          2.2,
+          20
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "point",
+          "xy": [
+            0.0,
+            1.0
+          ],
+          "at": "w12"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "Mia opened her mouth to apologize, and a green spot appeared on her nose before she could speak.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "not_shown": {
+        "nose": "nose prop banned for non-lie stories",
+        "spot": "paint spot, not bug spots"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She said \"Sorry,\" and another green spot bloomed on her chin.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "spot": "paint spot, not bug spots"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She cried. Each sob painted a new color down her cheeks—rose, then rust, then plum.",
+      "set": "school_hall",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "cry",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "That night I snuck into her room with a roll of gray duct tape.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "I taped her mouth shut while she slept.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "not_shown": {
+        "slept": "incidental reference, no sleep prop"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She woke up muffled, eyes wide, making small noises behind the tape.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She tapped her foot on the floor—tap tap tap—and a brown spot appeared on her knee.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "not_shown": {
+        "spot": "paint spot, not bug spots"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She waved her arms to get my attention—a red stripe went up her sleeve.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "wave",
+          "side": "r",
+          "at": "w4"
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "She couldn't win. Every movement made a sound, every sound made a color.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "So I taped her hands to her sides too. She sat perfectly still on the edge of her bed.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          -2.0,
+          1.0,
+          0
+        ],
+        "mia": [
+          5.5,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "neutral",
+          "at": "w6"
+        },
+        {
+          "who": "mia",
+          "do": "sit",
+          "on": "bed",
+          "at": "w0"
+        }
+      ],
+      "not_shown": {
+        "hands": "incidental reference, no hand prop"
+      },
+      "shots": [
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -42,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "wide",
+          "height": "chest",
+          "az": -26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "No breath too loud. No squeak of the mattress. No rustle of the sheets.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "neutral",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "For one full hour she was a statue.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "neutral",
+          "at": "w3"
+        }
+      ],
+      "not_shown": {
+        "statue": "metaphorical, no statue prop"
+      },
+      "shots": [
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "And slowly, every color on her skin began to fade. The red went first, then the blue, then the yellow. Gray back to normal.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 42,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "wide",
+          "height": "chest",
+          "az": 26,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "At the end of the hour I peeled the tape off her mouth.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "grin",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    },
+    {
+      "text": "She took a breath—slow, quiet—and said, \"Thank you.\" Just a whisper. No color appeared.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          4.0,
+          1.4,
+          -20
+        ],
+        "leo": [
+          0,
+          1.0,
+          0
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w10"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": -20,
+          "at": 0.0
+        },
+        {
+          "on": "mia",
+          "size": "medium",
+          "height": "chest",
+          "az": -30,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "We sat there in silence, the first real silence either of us had known.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "leo": [
+          0,
+          1.0,
+          0
+        ],
+        "mia": [
+          5.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "sit",
+          "on": "floor",
+          "at": "w0"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "leo",
+          "size": "medium",
+          "height": "chest",
+          "az": 30,
+          "at": 0.0
+        },
+        {
+          "on": "leo",
+          "size": "close",
+          "height": "chest",
+          "az": 18,
+          "at": 2.45
+        }
+      ]
+    },
+    {
+      "text": "\"Best quiet in town,\" she said, and this time her voice stayed clear.",
+      "set": "bedroom",
+      "life": [
+        0,
+        0
+      ],
+      "place": {
+        "mia": [
+          5.0,
+          1.4,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "shots": [
+        {
+          "on": "mia",
+          "size": "close",
+          "height": "chest",
+          "az": 20,
+          "at": 0.0
+        }
+      ]
+    }
+  ]
+}
